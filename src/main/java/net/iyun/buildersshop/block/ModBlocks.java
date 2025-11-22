@@ -9,6 +9,7 @@ import net.minecraft.item.BlockItem;
 import net.minecraft.item.Item;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
+import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 
 import static net.minecraft.block.Blocks.*;
@@ -1175,6 +1176,8 @@ public class ModBlocks {
     public static final Block SMOOTH_WARPED_SLAB = registerBlock("smooth_warped_slab", new SlabBlock(FabricBlockSettings.copyOf(WARPED_PLANKS)));
     public static final Block SMOOTH_WARPED_STAIR = registerBlock("smooth_warped_stair", new StairsBlock(ModBlocks.SMOOTH_WARPED.getDefaultState(),FabricBlockSettings.copyOf(WARPED_PLANKS)));
     public static final Block SMOOTH_WARPED_V_SLAB = registerBlock("smooth_warped_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(WARPED_PLANKS)));
+
+    public static final Block BIG_KELP = registerBlock("big_kelp", new Block(FabricBlockSettings.copyOf(DRIED_KELP_BLOCK).sounds(BlockSoundGroup.GRASS)));
 
 
     private static Block registerBlock(String name, Block block) {

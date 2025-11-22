@@ -285,6 +285,9 @@ public class ModModelProvider extends FabricModelProvider {
         BlockStateModelGenerator.BlockTexturePool smoothspr = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.SMOOTH_SPRUCE);
         BlockStateModelGenerator.BlockTexturePool smoothwar = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.SMOOTH_WARPED);
 
+        BlockStateModelGenerator.BlockTexturePool kelping = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.BIG_KELP);
+
+
         smoothwar.stairs(ModBlocks.SMOOTH_WARPED_STAIR);
         smoothwar.slab(ModBlocks.SMOOTH_WARPED_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_WARPED, ModBlocks.SMOOTH_WARPED_V_SLAB);

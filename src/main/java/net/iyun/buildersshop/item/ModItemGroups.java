@@ -968,6 +968,7 @@ public class ModItemGroups {
                         entries.add(ModBlocks.SMOOTH_WARPED_SLAB);
                         entries.add(ModBlocks.SMOOTH_WARPED_STAIR);
                         entries.add(ModBlocks.SMOOTH_WARPED_V_SLAB);
+                        entries.add(ModBlocks.BIG_KELP);
 
                     }).build());
 
