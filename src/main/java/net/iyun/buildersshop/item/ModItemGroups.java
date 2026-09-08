@@ -92,7 +92,6 @@ public class ModItemGroups {
                         entries.add(ModBlocks.WARPED_VERTICAL_SLAB);
                         entries.add(ModBlocks.ANDESITE_BRICKS);
                         entries.add(ModBlocks.ANDESITE_BRICKS_SLAB);
-                        entries.add(ModBlocks.ANDESITE_BRICKS_STAIRS);
                         entries.add(ModBlocks.ANDESITE_BRICKS_VERTICAL_SLAB);
                         entries.add(ModBlocks.ANDESITE_BRICKS_CRACKED);
                         entries.add(ModBlocks.ANDESITE_BRICKS_CRACKED_SLAB);
@@ -897,7 +896,6 @@ public class ModItemGroups {
                         entries.add(ModBlocks.SMOOTH_WARPED_STAIR);
                         entries.add(ModBlocks.SMOOTH_WARPED_V_SLAB);
                         entries.add(ModBlocks.BIG_KELP);
-                        entries.add(ModBlocks.NO_COLL_FENCE);
 
                     }).build());
 

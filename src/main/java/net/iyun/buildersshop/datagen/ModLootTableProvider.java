@@ -126,7 +126,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.CRACKED_DEEPSLATE_BRICKS_WALL);
         addDrop(ModBlocks.CRACKED_DEEPSLATE_TILES_WALL);
         addDrop(ModBlocks.DEEPSLATE_TILES_WALL);
-
         addDrop(ModBlocks.COBBLESTONE_FENCE);
         addDrop(ModBlocks.MOSSY_COBBLESTONE_FENCE);
         addDrop(ModBlocks.SMOOTH_STONE_FENCE);

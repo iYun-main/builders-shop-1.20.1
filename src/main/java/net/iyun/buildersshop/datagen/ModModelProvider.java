@@ -835,7 +835,6 @@ public class ModModelProvider extends FabricModelProvider {
 
         bambooplank.slab(ModBlocks.VERTICAL_BAMBOO_PLANK_SLAB);
         bambooplank.fence(ModBlocks.VERTICAL_BAMBOO_PLANK_FENCE);
-        bambooplank.fence(ModBlocks.NO_COLL_FENCE);
         bambooplank.wall(ModBlocks.VERTICAL_BAMBOO_PLANK_WALL);
         bambooplank.fenceGate(ModBlocks.VERTICAL_BAMBOO_PLANK_FENCE_GATE);
         bambooplank.stairs(ModBlocks.VERTICAL_BAMBOO_PLANK_STAIRS);
@@ -1141,7 +1140,6 @@ public class ModModelProvider extends FabricModelProvider {
         diobrickm.slab(ModBlocks.DIORITE_BRICKS_MOSSY_SLAB);
         diobrickm.stairs(ModBlocks.DIORITE_BRICKS_MOSSY_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.DIORITE_BRICKS_MOSSY, ModBlocks.DIORITE_BRICKS_MOSSY_VERTICAL_SLAB);
-
 
         andbrick.slab(ModBlocks.ANDESITE_BRICKS_SLAB);
         andbrick.stairs(ModBlocks.ANDESITE_BRICKS_STAIRS);
