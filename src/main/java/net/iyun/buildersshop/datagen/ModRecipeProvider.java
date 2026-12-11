@@ -252,15 +252,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         stonefences(ModBlocks.BLACKSTONE_FENCE, Blocks.BLACKSTONE,exporter);
         stonefences(ModBlocks.GILDED_BLACKSTONE_FENCE, Blocks.GILDED_BLACKSTONE,exporter);
 
-        stonefences(ModBlocks.P_ICE_FENCE, Blocks.PACKED_ICE,exporter);
-        stonefences(ModBlocks.B_ICE_FENCE, Blocks.BLUE_ICE,exporter);
-        stonefences(ModBlocks.MOSS_FENCE, Blocks.MOSS_BLOCK,exporter);
-        stonefences(ModBlocks.CALCITE_FENCE, Blocks.CALCITE,exporter);
-        stonefences(ModBlocks.TUFF_FENCE, Blocks.TUFF,exporter);
-        stonefences(ModBlocks.DRIPSTONE_FENCE, Blocks.DRIPSTONE_BLOCK,exporter);
-        stonefences(ModBlocks.OBSIDIAN_FENCE, Blocks.OBSIDIAN,exporter);
-        stonefences(ModBlocks.C_OBSIDIAN_FENCE, Blocks.CRYING_OBSIDIAN,exporter);
-        stonefences(ModBlocks.SOUL_SOIL_FENCE, Blocks.SOUL_SOIL,exporter);
 
 
         offerSlabRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TUFF_TILES_SLAB, ModBlocks.TUFF_TILES);
@@ -321,13 +312,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.P_ICE_WALL, Blocks.PACKED_ICE);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.B_ICE_WALL, Blocks.BLUE_ICE);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.MOSS_WALL, Blocks.MOSS_BLOCK);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.CALCITE_WALL, Blocks.CALCITE);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.TUFF_WALL, Blocks.TUFF);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.DRIPSTONE_WALL, Blocks.DRIPSTONE_BLOCK);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.OBSIDIAN_WALL, Blocks.OBSIDIAN);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.C_OBSIDIAN_WALL, Blocks.CRYING_OBSIDIAN);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.SOUL_SOIL_WALL, Blocks.SOUL_SOIL);
 
         createStairsRecipe(ModBlocks.TUFF_TILES_STAIRS, Ingredient.ofItems(ModBlocks.TUFF_TILES))
                 .criterion(hasItem(ModBlocks.TUFF_TILES),conditionsFromItem(ModBlocks.TUFF_TILES_STAIRS))
@@ -414,72 +400,22 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .criterion(hasItem(ModBlocks.VERTICAL_CRIMSON_PLANK), conditionsFromItem(ModBlocks.VERTICAL_CRIMSON_PLANK_FENCE))
                 .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.VERTICAL_CRIMSON_PLANK_FENCE)));
 
-        createFenceRecipe(ModBlocks.DIRT_FENCE, Ingredient.ofItems(Blocks.DIRT))
-                .criterion(hasItem(ModBlocks.DIRT_FENCE), conditionsFromItem(Blocks.DIRT))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.DIRT_FENCE)));
 
-        createFenceRecipe(ModBlocks.CDIRT_FENCE, Ingredient.ofItems(Blocks.COARSE_DIRT))
-                .criterion(hasItem(ModBlocks.CDIRT_FENCE), conditionsFromItem(Blocks.COARSE_DIRT))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.CDIRT_FENCE)));
 
-        createFenceRecipe(ModBlocks.RDIRT_FENCE, Ingredient.ofItems(Blocks.ROOTED_DIRT))
-                .criterion(hasItem(ModBlocks.RDIRT_FENCE), conditionsFromItem(Blocks.ROOTED_DIRT))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.RDIRT_FENCE)));
-
-        createFenceRecipe(ModBlocks.MUD_FENCE, Ingredient.ofItems(Blocks.MUD))
-                .criterion(hasItem(ModBlocks.MUD_FENCE), conditionsFromItem(Blocks.MUD))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.MUD_FENCE)));
-
-        createFenceRecipe(ModBlocks.PMUD_FENCE, Ingredient.ofItems(Blocks.PACKED_MUD))
-                .criterion(hasItem(ModBlocks.PMUD_FENCE), conditionsFromItem(Blocks.PACKED_MUD))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.PMUD_FENCE)));
-
-        createFenceRecipe(ModBlocks.CLAY_FENCE, Ingredient.ofItems(Blocks.CLAY))
-                .criterion(hasItem(ModBlocks.CLAY_FENCE), conditionsFromItem(Blocks.CLAY))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.CLAY_FENCE)));
-
-        // Wool
-        woolfence(ModBlocks.WHITE_WOOL_FENCE, Blocks.WHITE_WOOL, exporter);
-        woolfence(ModBlocks.GRAY_WOOL_FENCE, Blocks.GRAY_WOOL, exporter);
-        woolfence(ModBlocks.LIGHT_GRAY_WOOL_FENCE, Blocks.LIGHT_GRAY_WOOL, exporter);
-        woolfence(ModBlocks.BLACK_WOOL_FENCE, Blocks.BLACK_WOOL, exporter);
-        woolfence(ModBlocks.BROWN_WOOL_FENCE, Blocks.BROWN_WOOL, exporter);
-        woolfence(ModBlocks.RED_WOOL_FENCE, Blocks.RED_WOOL, exporter);
-        woolfence(ModBlocks.ORANGE_WOOL_FENCE, Blocks.ORANGE_WOOL, exporter);
-        woolfence(ModBlocks.YELLOW_WOOL_FENCE, Blocks.YELLOW_WOOL, exporter);
-        woolfence(ModBlocks.LIME_WOOL_FENCE, Blocks.LIME_WOOL, exporter);
-        woolfence(ModBlocks.GREEN_WOOL_FENCE, Blocks.GREEN_WOOL, exporter);
-        woolfence(ModBlocks.CYAN_WOOL_FENCE, Blocks.CYAN_WOOL, exporter);
-        woolfence(ModBlocks.LIGHT_BLUE_WOOL_FENCE, Blocks.LIGHT_BLUE_WOOL, exporter);
-        woolfence(ModBlocks.BLUE_WOOL_FENCE, Blocks.BLUE_WOOL, exporter);
-        woolfence(ModBlocks.PURPLE_WOOL_FENCE, Blocks.PURPLE_WOOL, exporter);
-        woolfence(ModBlocks.MAGENTA_WOOL_FENCE, Blocks.MAGENTA_WOOL, exporter);
-        woolfence(ModBlocks.PINK_WOOL_FENCE, Blocks.PINK_WOOL, exporter);
 
 
         stonefences(ModBlocks.BRICKS_FENCE, Blocks.BRICKS, exporter);
 
         stonefences(ModBlocks.ANDESITE_BRICKS_FENCE, ModBlocks.ANDESITE_BRICKS, exporter);
         stonefences(ModBlocks.ANDESITE_BRICKS_CRACKED_FENCE, ModBlocks.ANDESITE_BRICKS_CRACKED, exporter);
-        stonefences(ModBlocks.ANDESITE_BRICKS_MOSSY_FENCE, ModBlocks.ANDESITE_BRICKS_MOSSY, exporter);
-
-        stonefences(ModBlocks.DIORITE_BRICKS_FENCE, ModBlocks.DIORITE_BRICKS, exporter);
-        stonefences(ModBlocks.DIORITE_BRICKS_CRACKED_FENCE, ModBlocks.DIORITE_BRICKS_CRACKED, exporter);
-        stonefences(ModBlocks.DIORITE_BRICKS_MOSSY_FENCE, ModBlocks.DIORITE_BRICKS_MOSSY, exporter);
 
         stonefences(ModBlocks.GRANITE_BRICKS_FENCE, ModBlocks.GRANITE_BRICKS, exporter);
         stonefences(ModBlocks.GRANITE_BRICKS_CRACKED_FENCE, ModBlocks.GRANITE_BRICKS_CRACKED, exporter);
         stonefences(ModBlocks.GRANITE_BRICKS_MOSSY_FENCE, ModBlocks.GRANITE_BRICKS_MOSSY, exporter);
 
-        stonefences(ModBlocks.OBSIDIAN_BRICKS_FENCE, ModBlocks.OBSIDIAN_BRICKS, exporter);
-        stonefences(ModBlocks.OBSIDIAN_BRICKS_CRACKED_FENCE, ModBlocks.OBSIDIAN_BRICKS_CRACKED, exporter);
-        stonefences(ModBlocks.OBSIDIAN_BRICKS_MOSSY_FENCE, ModBlocks.OBSIDIAN_BRICKS_MOSSY, exporter);
-
         stonefences(ModBlocks.TILES_OBSIDIAN_FENCE, ModBlocks.TILES_OBSIDIAN, exporter);
         stonefences(ModBlocks.TILES_CRACKED_OBSIDIAN_FENCE, ModBlocks.TILES_CRACKED_OBSIDIAN, exporter);
         stonefences(ModBlocks.TILES_MOSSY_OBSIDIAN_FENCE, ModBlocks.TILES_MOSSY_OBSIDIAN, exporter);
-
-        stonefences(ModBlocks.COBSIDIAN_BRICKS_FENCE, ModBlocks.COBSIDIAN_BRICKS, exporter);
 
         stonefences(ModBlocks.COBBLESTONE_FENCE, Blocks.COBBLESTONE, exporter);
         stonefences(ModBlocks.MOSSY_COBBLESTONE_FENCE, Blocks.MOSSY_COBBLESTONE, exporter);
@@ -510,51 +446,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         stonefences(ModBlocks.CALCITE_BRICKS_MOSSY_FENCE, ModBlocks.CALCITE_BRICKS_MOSSY,exporter);
         stonefences(ModBlocks.CALCITE_TILES_CRACKED_FENCE, ModBlocks.CALCITE_TILES_CRACKED,exporter);
         stonefences(ModBlocks.CALCITE_BRICKS_CRACKED_FENCE, ModBlocks.CALCITE_BRICKS_CRACKED,exporter);
-
-        stonefences(ModBlocks.AMETHYST_FENCE, Blocks.AMETHYST_BLOCK,exporter);
-        stonefences(ModBlocks.PURPUR_FENCE, Blocks.PURPUR_BLOCK,exporter);
-        stonefences(ModBlocks.END_STONE_FENCE, Blocks.END_STONE,exporter);
-        stonefences(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_FENCE, Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS,exporter);
-        stonefences(ModBlocks.POLISHED_BLACKSTONE_BRICKS_FENCE, Blocks.POLISHED_BLACKSTONE_BRICKS,exporter);
-        stonefences(ModBlocks.POLISHED_BLACKSTONE_FENCE, Blocks.POLISHED_BLACKSTONE,exporter);
-        stonefences(ModBlocks.END_STONE_BRICKS_FENCE, Blocks.END_STONE_BRICKS,exporter);
-        stonefences(ModBlocks.QUARTZ_BRICKS_FENCE, Blocks.QUARTZ_BRICKS,exporter);
-        stonefences(ModBlocks.TERRACOTTA_FENCE, Blocks.TERRACOTTA,exporter);
-        stonefences(ModBlocks.WHITE_TERRACOTTA_FENCE, Blocks.WHITE_TERRACOTTA,exporter);
-        stonefences(ModBlocks.LIGHT_GRAY_TERRACOTTA_FENCE, Blocks.LIGHT_GRAY_TERRACOTTA,exporter);
-        stonefences(ModBlocks.GRAY_TERRACOTTA_FENCE, Blocks.GRAY_TERRACOTTA,exporter);
-        stonefences(ModBlocks.BLACK_TERRACOTTA_FENCE, Blocks.BLACK_TERRACOTTA,exporter);
-        stonefences(ModBlocks.BROWN_TERRACOTTA_FENCE, Blocks.BROWN_TERRACOTTA,exporter);
-        stonefences(ModBlocks.RED_TERRACOTTA_FENCE, Blocks.RED_TERRACOTTA,exporter);
-        stonefences(ModBlocks.ORANGE_TERRACOTTA_FENCE, Blocks.ORANGE_TERRACOTTA,exporter);
-        stonefences(ModBlocks.YELLOW_TERRACOTTA_FENCE, Blocks.YELLOW_TERRACOTTA,exporter);
-        stonefences(ModBlocks.LIME_TERRACOTTA_FENCE, Blocks.LIME_TERRACOTTA,exporter);
-        stonefences(ModBlocks.GREEN_TERRACOTTA_FENCE, Blocks.GREEN_TERRACOTTA,exporter);
-        stonefences(ModBlocks.CYAN_TERRACOTTA_FENCE, Blocks.CYAN_TERRACOTTA,exporter);
-        stonefences(ModBlocks.LIGHT_BLUE_TERRACOTTA_FENCE, Blocks.LIGHT_BLUE_TERRACOTTA,exporter);
-        stonefences(ModBlocks.BLUE_TERRACOTTA_FENCE, Blocks.BLUE_TERRACOTTA,exporter);
-        stonefences(ModBlocks.PURPLE_TERRACOTTA_FENCE, Blocks.PURPLE_TERRACOTTA,exporter);
-        stonefences(ModBlocks.MAGENTA_TERRACOTTA_FENCE, Blocks.MAGENTA_TERRACOTTA,exporter);
-        stonefences(ModBlocks.PINK_TERRACOTTA_FENCE, Blocks.PINK_TERRACOTTA,exporter);
-
-        stonefences(ModBlocks.WHITE_CONCRETE_FENCE, Blocks.WHITE_CONCRETE,exporter);
-        stonefences(ModBlocks.LIGHT_GRAY_CONCRETE_FENCE, Blocks.LIGHT_GRAY_CONCRETE,exporter);
-        stonefences(ModBlocks.GRAY_CONCRETE_FENCE, Blocks.GRAY_CONCRETE,exporter);
-        stonefences(ModBlocks.BLACK_CONCRETE_FENCE, Blocks.BLACK_CONCRETE,exporter);
-        stonefences(ModBlocks.BROWN_CONCRETE_FENCE, Blocks.BROWN_CONCRETE,exporter);
-        stonefences(ModBlocks.RED_CONCRETE_FENCE, Blocks.RED_CONCRETE,exporter);
-        stonefences(ModBlocks.ORANGE_CONCRETE_FENCE, Blocks.ORANGE_CONCRETE,exporter);
-        stonefences(ModBlocks.YELLOW_CONCRETE_FENCE, Blocks.YELLOW_CONCRETE,exporter);
-        stonefences(ModBlocks.LIME_CONCRETE_FENCE, Blocks.LIME_CONCRETE,exporter);
-        stonefences(ModBlocks.GREEN_CONCRETE_FENCE, Blocks.GREEN_CONCRETE,exporter);
-        stonefences(ModBlocks.CYAN_CONCRETE_FENCE, Blocks.CYAN_CONCRETE,exporter);
-        stonefences(ModBlocks.LIGHT_BLUE_CONCRETE_FENCE, Blocks.LIGHT_BLUE_CONCRETE,exporter);
-        stonefences(ModBlocks.BLUE_CONCRETE_FENCE, Blocks.BLUE_CONCRETE,exporter);
-        stonefences(ModBlocks.PURPLE_CONCRETE_FENCE, Blocks.PURPLE_CONCRETE,exporter);
-        stonefences(ModBlocks.MAGENTA_CONCRETE_FENCE, Blocks.MAGENTA_CONCRETE,exporter);
-        stonefences(ModBlocks.PINK_CONCRETE_FENCE, Blocks.PINK_CONCRETE,exporter);
-
-
 
         offerSlabRecipe(exporter,RecipeCategory.BUILDING_BLOCKS,ModBlocks.VERTICAL_OAK_PLANK_SLAB, ModBlocks.VERTICAL_OAK_PLANK);
         offerSlabRecipe(exporter,RecipeCategory.BUILDING_BLOCKS,ModBlocks.VERTICAL_BIRCH_PLANK_SLAB, ModBlocks.VERTICAL_BIRCH_PLANK);
@@ -744,36 +635,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_WALL, ModBlocks.SMOOTH_STONE_BRICKS_CRACKED);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS, ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_WALL, ModBlocks.SMOOTH_STONE_BRICKS_MOSSY);
 
-        // Dirt
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.DIRT_WALL, Blocks.DIRT);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.RDIRT_WALL, Blocks.ROOTED_DIRT);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.CDIRT_WALL, Blocks.COARSE_DIRT);
-
-        // Mud
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.MUD_WALL, Blocks.MUD);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.PMUD_WALL, Blocks.PACKED_MUD);
-
-        // clay
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.CLAY_WALL, Blocks.CLAY);
-
-        // Wool
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.WHITE_WOOL_WALL, Blocks.WHITE_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.GRAY_WOOL_WALL, Blocks.GRAY_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.LIGHT_GRAY_WOOL_WALL, Blocks.LIGHT_GRAY_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.BLACK_WOOL_WALL, Blocks.BLACK_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.BROWN_WOOL_WALL, Blocks.BROWN_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.RED_WOOL_WALL, Blocks.RED_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.ORANGE_WOOL_WALL, Blocks.ORANGE_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.YELLOW_WOOL_WALL, Blocks.YELLOW_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.LIME_WOOL_WALL, Blocks.LIME_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.GREEN_WOOL_WALL, Blocks.GREEN_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.CYAN_WOOL_WALL, Blocks.CYAN_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.LIGHT_BLUE_WOOL_WALL, Blocks.LIGHT_BLUE_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.BLUE_WOOL_WALL, Blocks.BLUE_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.PURPLE_WOOL_WALL, Blocks.PURPLE_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.MAGENTA_WOOL_WALL, Blocks.MAGENTA_WOOL);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.PINK_WOOL_WALL, Blocks.PINK_WOOL);
-
         // Stone
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.CRACKED_STONE_BRICKS_WALL, Blocks.CRACKED_STONE_BRICKS);
 
@@ -784,7 +645,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         // andesite
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.ANDESITE_BRICKS_WALL, ModBlocks.ANDESITE_BRICKS);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.ANDESITE_BRICKS_CRACKED_WALL, ModBlocks.ANDESITE_BRICKS_CRACKED);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.ANDESITE_BRICKS_MOSSY_WALL, ModBlocks.ANDESITE_BRICKS_MOSSY);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_ANDESITE_WALL, ModBlocks.TILES_ANDESITE);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_CRACKED_ANDESITE_WALL, ModBlocks.TILES_CRACKED_ANDESITE);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_MOSSY_ANDESITE_WALL, ModBlocks.TILES_MOSSY_ANDESITE);
@@ -798,24 +658,14 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_MOSSY_GRANITE_WALL, ModBlocks.TILES_MOSSY_GRANITE);
 
         // Diorite
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.DIORITE_BRICKS_WALL, ModBlocks.DIORITE_BRICKS);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.DIORITE_BRICKS_CRACKED_WALL, ModBlocks.DIORITE_BRICKS_CRACKED);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.DIORITE_BRICKS_MOSSY_WALL, ModBlocks.DIORITE_BRICKS_MOSSY);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_DIORITE_WALL, ModBlocks.TILES_DIORITE);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_CRACKED_DIORITE_WALL, ModBlocks.TILES_CRACKED_DIORITE);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_MOSSY_DIORITE_WALL, ModBlocks.TILES_MOSSY_DIORITE);
 
         // Obsidian
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.OBSIDIAN_BRICKS_WALL, ModBlocks.OBSIDIAN_BRICKS);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.OBSIDIAN_BRICKS_CRACKED_WALL, ModBlocks.OBSIDIAN_BRICKS_CRACKED);
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.OBSIDIAN_BRICKS_MOSSY_WALL, ModBlocks.OBSIDIAN_BRICKS_MOSSY);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_OBSIDIAN_WALL, ModBlocks.TILES_OBSIDIAN);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_CRACKED_OBSIDIAN_WALL, ModBlocks.TILES_CRACKED_OBSIDIAN);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.TILES_MOSSY_OBSIDIAN_WALL, ModBlocks.TILES_MOSSY_OBSIDIAN);
-
-        // Crying Obsidian
-        offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.COBSIDIAN_BRICKS_WALL, ModBlocks.COBSIDIAN_BRICKS);
-
 
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.VERTICAL_OAK_PLANK_WALL, ModBlocks.VERTICAL_OAK_PLANK);
         offerWallRecipe(exporter,RecipeCategory.DECORATIONS,ModBlocks.VERTICAL_BAMBOO_PLANK_WALL, ModBlocks.VERTICAL_BAMBOO_PLANK);
@@ -885,10 +735,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         createStairsRecipe(ModBlocks.RDIRT_STAIRS, Ingredient.ofItems(Blocks.ROOTED_DIRT))
                 .criterion(hasItem(Blocks.ROOTED_DIRT),conditionsFromItem(ModBlocks.RDIRT_STAIRS))
                 .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.RDIRT_STAIRS)));
-
-        createStairsRecipe(ModBlocks.MUD_STAIRS, Ingredient.ofItems(Blocks.MUD))
-                .criterion(hasItem(Blocks.MUD),conditionsFromItem(ModBlocks.MUD_STAIRS))
-                .offerTo(exporter, new Identifier(getRecipeName(ModBlocks.MUD_STAIRS)));
 
         createStairsRecipe(ModBlocks.PMUD_STAIRS, Ingredient.ofItems(Blocks.PACKED_MUD))
                 .criterion(hasItem(Blocks.PACKED_MUD),conditionsFromItem(ModBlocks.PMUD_STAIRS))
@@ -1510,20 +1356,14 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIRT_SLAB, Blocks.DIRT,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIRT_VERTICAL_SLAB, Blocks.DIRT,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIRT_STAIRS, Blocks.DIRT);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIRT_WALL, Blocks.DIRT);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CDIRT_WALL, Blocks.COARSE_DIRT);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CDIRT_SLAB, Blocks.COARSE_DIRT,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CDIRT_VERTICAL_SLAB, Blocks.COARSE_DIRT,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.RDIRT_VERTICAL_SLAB, Blocks.ROOTED_DIRT,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.RDIRT_SLAB, Blocks.ROOTED_DIRT,2);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.RDIRT_WALL, Blocks.ROOTED_DIRT);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_SLAB, Blocks.MUD,2);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_STAIRS, Blocks.MUD);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_WALL, Blocks.MUD);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MUD_VERTICAL_SLAB, Blocks.MUD,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PMUD_SLAB, Blocks.PACKED_MUD,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PMUD_STAIRS, Blocks.PACKED_MUD);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PMUD_WALL, Blocks.PACKED_MUD);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PMUD_VERTICAL_SLAB, Blocks.PACKED_MUD,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_VERTICAL_SLAB, Blocks.STONE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.STONE_WALL, Blocks.STONE);
@@ -1756,13 +1596,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS, Blocks.DIORITE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_SLAB, Blocks.DIORITE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_STAIRS, Blocks.DIORITE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_WALL, Blocks.DIORITE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_FENCE, Blocks.DIORITE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_VERTICAL_SLAB, Blocks.DIORITE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_VERTICAL_SLAB, ModBlocks.DIORITE_BRICKS,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_SLAB, ModBlocks.DIORITE_BRICKS,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_STAIRS, ModBlocks.DIORITE_BRICKS);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_FENCE, ModBlocks.DIORITE_BRICKS);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TILES_MOSSY_DIORITE_STAIRS, ModBlocks.TILES_MOSSY_DIORITE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TILES_MOSSY_DIORITE_SLAB, ModBlocks.TILES_MOSSY_DIORITE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TILES_MOSSY_DIORITE_WALL, ModBlocks.TILES_MOSSY_DIORITE);
@@ -1771,50 +1608,38 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_SLAB, Blocks.OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_V_SLAB, Blocks.OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_STAIR, Blocks.OBSIDIAN);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_FENCE, Blocks.OBSIDIAN);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_WALL, Blocks.OBSIDIAN);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.P_ICE_SLAB, Blocks.PACKED_ICE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.P_ICE_V_SLAB, Blocks.PACKED_ICE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.P_ICE_STAIR, Blocks.PACKED_ICE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.P_ICE_FENCE, Blocks.PACKED_ICE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.P_ICE_WALL, Blocks.PACKED_ICE);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.B_ICE_SLAB, Blocks.BLUE_ICE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.B_ICE_V_SLAB, Blocks.BLUE_ICE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.B_ICE_STAIR, Blocks.BLUE_ICE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.B_ICE_FENCE, Blocks.BLUE_ICE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.B_ICE_WALL, Blocks.BLUE_ICE);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_SLAB, Blocks.CALCITE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_V_SLAB, Blocks.CALCITE,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_STAIR, Blocks.CALCITE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_FENCE, Blocks.CALCITE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_WALL, Blocks.CALCITE);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_SLAB, Blocks.TUFF,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_V_SLAB, Blocks.TUFF,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_STAIR, Blocks.TUFF);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_FENCE, Blocks.TUFF);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TUFF_WALL, Blocks.TUFF);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_SLAB, Blocks.DRIPSTONE_BLOCK,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_V_SLAB, Blocks.DRIPSTONE_BLOCK,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_STAIR, Blocks.DRIPSTONE_BLOCK);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_FENCE, Blocks.DRIPSTONE_BLOCK);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_WALL, Blocks.DRIPSTONE_BLOCK);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.C_OBSIDIAN_SLAB, Blocks.CRYING_OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.C_OBSIDIAN_V_SLAB, Blocks.CRYING_OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.C_OBSIDIAN_STAIR, Blocks.CRYING_OBSIDIAN);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.C_OBSIDIAN_FENCE, Blocks.CRYING_OBSIDIAN);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.C_OBSIDIAN_WALL, Blocks.CRYING_OBSIDIAN);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SOUL_SOIL_SLAB, Blocks.SOUL_SOIL,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SOUL_SOIL_V_SLAB, Blocks.SOUL_SOIL,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SOUL_SOIL_STAIR, Blocks.SOUL_SOIL);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SOUL_SOIL_FENCE, Blocks.SOUL_SOIL);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SOUL_SOIL_WALL, Blocks.SOUL_SOIL);
 
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BEVEL_OAK_SLAB, ModBlocks.BEVEL_OAK,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BEVEL_OAK_V_SLAB, ModBlocks.BEVEL_OAK,2);
@@ -1888,13 +1713,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS, Blocks.OBSIDIAN);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_SLAB, Blocks.OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_STAIRS, Blocks.OBSIDIAN);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_WALL, Blocks.OBSIDIAN);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_FENCE, Blocks.OBSIDIAN);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_VERTICAL_SLAB, Blocks.OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_VERTICAL_SLAB, ModBlocks.OBSIDIAN_BRICKS,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_SLAB, ModBlocks.OBSIDIAN_BRICKS,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_STAIRS, ModBlocks.OBSIDIAN_BRICKS);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.OBSIDIAN_BRICKS_FENCE, ModBlocks.OBSIDIAN_BRICKS);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TILES_MOSSY_OBSIDIAN_STAIRS, ModBlocks.TILES_MOSSY_OBSIDIAN);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TILES_MOSSY_OBSIDIAN_SLAB, ModBlocks.TILES_MOSSY_OBSIDIAN,2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TILES_MOSSY_OBSIDIAN_WALL, ModBlocks.TILES_MOSSY_OBSIDIAN);
@@ -1946,31 +1768,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMOOTH_STONE_TILES_CRACKED_STAIRS, ModBlocks.SMOOTH_STONE_TILES_CRACKED);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMOOTH_STONE_TILES_CRACKED_WALL, ModBlocks.SMOOTH_STONE_TILES_CRACKED);
 
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.AMETHYST_FENCE, Blocks.AMETHYST_BLOCK);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PURPUR_FENCE, Blocks.PURPUR_BLOCK);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_FENCE, Blocks.END_STONE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_FENCE, Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_BLACKSTONE_BRICKS_FENCE, Blocks.POLISHED_BLACKSTONE_BRICKS);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_BLACKSTONE_FENCE, Blocks.POLISHED_BLACKSTONE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_BRICKS_FENCE, Blocks.END_STONE_BRICKS);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.QUARTZ_BRICKS_FENCE, Blocks.QUARTZ_BRICKS);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.TERRACOTTA_FENCE, Blocks.TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.WHITE_TERRACOTTA_FENCE, Blocks.WHITE_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_GRAY_TERRACOTTA_FENCE, Blocks.LIGHT_GRAY_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRAY_TERRACOTTA_FENCE, Blocks.GRAY_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACK_TERRACOTTA_FENCE, Blocks.BLACK_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BROWN_TERRACOTTA_FENCE, Blocks.BROWN_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.RED_TERRACOTTA_FENCE, Blocks.RED_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.ORANGE_TERRACOTTA_FENCE, Blocks.ORANGE_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.YELLOW_TERRACOTTA_FENCE, Blocks.YELLOW_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIME_TERRACOTTA_FENCE, Blocks.LIME_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.GREEN_TERRACOTTA_FENCE, Blocks.GREEN_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CYAN_TERRACOTTA_FENCE, Blocks.CYAN_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_BLUE_TERRACOTTA_FENCE, Blocks.LIGHT_BLUE_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLUE_TERRACOTTA_FENCE, Blocks.BLUE_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PURPLE_TERRACOTTA_FENCE, Blocks.PURPLE_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MAGENTA_TERRACOTTA_FENCE, Blocks.MAGENTA_TERRACOTTA);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PINK_TERRACOTTA_FENCE, Blocks.PINK_TERRACOTTA);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.AMETHYST_STAIRS, Blocks.AMETHYST_BLOCK);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.END_STONE_STAIRS, Blocks.END_STONE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_STAIRS, Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS);
@@ -2059,22 +1856,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MAGENTA_TERRACOTTA_VERTICAL_SLAB, Blocks.MAGENTA_TERRACOTTA, 2);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PINK_TERRACOTTA_VERTICAL_SLAB, Blocks.PINK_TERRACOTTA, 2);
 
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.WHITE_CONCRETE_FENCE, Blocks.WHITE_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_GRAY_CONCRETE_FENCE, Blocks.LIGHT_GRAY_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRAY_CONCRETE_FENCE, Blocks.GRAY_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLACK_CONCRETE_FENCE, Blocks.BLACK_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BROWN_CONCRETE_FENCE, Blocks.BROWN_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.RED_CONCRETE_FENCE, Blocks.RED_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.ORANGE_CONCRETE_FENCE, Blocks.ORANGE_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.YELLOW_CONCRETE_FENCE, Blocks.YELLOW_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIME_CONCRETE_FENCE, Blocks.LIME_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.GREEN_CONCRETE_FENCE, Blocks.GREEN_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.CYAN_CONCRETE_FENCE, Blocks.CYAN_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_BLUE_CONCRETE_FENCE, Blocks.LIGHT_BLUE_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.BLUE_CONCRETE_FENCE, Blocks.BLUE_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PURPLE_CONCRETE_FENCE, Blocks.PURPLE_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.MAGENTA_CONCRETE_FENCE, Blocks.MAGENTA_CONCRETE);
-        offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.PINK_CONCRETE_FENCE, Blocks.PINK_CONCRETE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.WHITE_CONCRETE_STAIRS, Blocks.WHITE_CONCRETE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.LIGHT_GRAY_CONCRETE_STAIRS, Blocks.LIGHT_GRAY_CONCRETE);
         offerStonecuttingRecipe(exporter,RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRAY_CONCRETE_STAIRS, Blocks.GRAY_CONCRETE);
