@@ -112,78 +112,58 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.MAGENTA_WOOL_VERTICAL_SLAB,"Vertical Magenta Wool Slab");
         translationBuilder.add(ModBlocks.PINK_WOOL_VERTICAL_SLAB,"Vertical Pink Wool Slab");
 
-        translationBuilder.add(ModBlocks.COBBLESTONE_FENCE,"Cobblestone Fence");
         translationBuilder.add(ModBlocks.COBBLESTONE_VERTICAL_SLAB,"Vertical Cobblestone Slab");
 
-        translationBuilder.add(ModBlocks.MOSSY_COBBLESTONE_FENCE,"Mossy Cobblestone Fence");
         translationBuilder.add(ModBlocks.MOSSY_COBBLESTONE_VERTICAL_SLAB,"Vertical Mossy Cobblestone Slab");
 
         translationBuilder.add(ModBlocks.SMOOTH_STONE_STAIRS,"Smooth Stone Stairs");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_WALL,"Smooth Stone Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_FENCE,"Smooth Stone Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_VERTICAL_SLAB,"Vertical Smooth Stone Slab");
 
-        translationBuilder.add(ModBlocks.STONE_BRICKS_FENCE,"Stone Bricks Fence");
         translationBuilder.add(ModBlocks.STONE_BRICKS_VERTICAL_SLAB,"Vertical Stone Bricks Slab");
 
         translationBuilder.add(ModBlocks.STONE_WALL,"Stone Wall");
-        translationBuilder.add(ModBlocks.STONE_FENCE,"Stone Fence");
         translationBuilder.add(ModBlocks.STONE_VERTICAL_SLAB,"Vertical Stone Slab");
 
         translationBuilder.add(ModBlocks.CRACKED_STONE_BRICKS_STAIRS,"Cracked Stone Bricks Stairs");
         translationBuilder.add(ModBlocks.CRACKED_STONE_BRICKS_SLAB,"Cracked Stone Bricks Slab");
-        translationBuilder.add(ModBlocks.CRACKED_STONE_BRICKS_WALL,"Cracked Stone Bricks Wall");
-        translationBuilder.add(ModBlocks.CRACKED_STONE_BRICKS_FENCE,"Cracked Stone Bricks Fence");
         translationBuilder.add(ModBlocks.CRACKED_STONE_BRICKS_VERTICAL_SLAB,"Vertical Cracked Stone Bricks Slab");
 
         translationBuilder.add(ModBlocks.CHISELED_STONE_BRICKS_STAIRS,"Chiseled Stone Bricks Stairs");
         translationBuilder.add(ModBlocks.CHISELED_STONE_BRICKS_SLAB,"Chiseled Stone Bricks Slab");
         translationBuilder.add(ModBlocks.CHISELED_STONE_BRICKS_VERTICAL_SLAB,"Vertical Chiseled Stone Bricks Slab");
 
-        translationBuilder.add(ModBlocks.MOSSY_STONE_BRICKS_FENCE,"Mossy Stone Brick Fence");
         translationBuilder.add(ModBlocks.MOSSY_STONE_BRICKS_VERTICAL_SLAB,"Vertical Mossy Stone Brick Slab");
 
-        translationBuilder.add(ModBlocks.GRANITE_FENCE,"Granite Fence");
         translationBuilder.add(ModBlocks.GRANITE_VERTICAL_SLAB,"Vertical Granite Slab");
 
-        translationBuilder.add(ModBlocks.DIORITE_FENCE,"Diorite Fence");
         translationBuilder.add(ModBlocks.DIORITE_VERTICAL_SLAB,"Vertical Diorite Slab");
 
-        translationBuilder.add(ModBlocks.ANDESITE_FENCE,"Andesite Fence");
         translationBuilder.add(ModBlocks.ANDESITE_VERTICAL_SLAB,"Vertical Andesite Slab");
 
-        translationBuilder.add(ModBlocks.COBBLED_DEEPSLATE_FENCE,"Cobbled Deepslate Fence");
         translationBuilder.add(ModBlocks.COBBLED_DEEPSLATE_VERTICAL_SLAB,"Vertical Cobbled Deepslate Slab");
 
         translationBuilder.add(ModBlocks.CHISELED_DEEPSLATE_SLAB,"Chiseled Deepslate Slab");
         translationBuilder.add(ModBlocks.CHISELED_DEEPSLATE_STAIRS,"Chiseled Deepslate Stairs");
         translationBuilder.add(ModBlocks.CHISELED_DEEPSLATE_VERTICAL_SLAB,"Vertical Chiseled Deepslate Slab");
 
-        translationBuilder.add(ModBlocks.POLISHED_DEEPSLATE_FENCE,"Polished Deepslate Fence");
         translationBuilder.add(ModBlocks.POLISHED_DEEPSLATE_VERTICAL_SLAB,"Vertical Polished Deepslate Slab");
 
-        translationBuilder.add(ModBlocks.DEEPSLATE_BRICKS_FENCE,"Deepslate Bricks Fence");
         translationBuilder.add(ModBlocks.DEEPSLATE_BRICKS_VERTICAL_SLAB,"Vertical Deepslate Bricks Slab");
 
-        translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_BRICKS_FENCE,"Cracked Deepslate Bricks Fence");
-        translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_BRICKS_WALL,"Cracked Deepslate Bricks Wall");
         translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_BRICKS_SLAB,"Cracked Deepslate Bricks Slab");
         translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_BRICKS_STAIRS,"Cracked Deepslate Bricks Stairs");
         translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_BRICKS_VERTICAL_SLAB,"Vertical Cracked Deepslate Bricks Slab");
 
-        translationBuilder.add(ModBlocks.DEEPSLATE_TILES_FENCE,"Deepslate Tiles Fence");
         translationBuilder.add(ModBlocks.DEEPSLATE_TILES_WALL,"Deepslate Tiles Wall");
         translationBuilder.add(ModBlocks.DEEPSLATE_TILES_SLAB,"Deepslate Tiles Slab");
         translationBuilder.add(ModBlocks.DEEPSLATE_TILES_STAIRS,"Deepslate Tiles Stairs");
         translationBuilder.add(ModBlocks.DEEPSLATE_TILES_VERTICAL_SLAB,"Vertical Deepslate Tiles Slab");
 
-        translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_TILES_FENCE,"Cracked Deepslate Tiles Fence");
-        translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_TILES_WALL,"Cracked Deepslate Tiles Wall");
         translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_TILES_SLAB,"Cracked Deepslate Tiles Slab");
         translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_TILES_STAIRS,"Cracked Deepslate Tiles Stairs");
         translationBuilder.add(ModBlocks.CRACKED_DEEPSLATE_TILES_VERTICAL_SLAB,"Vertical Cracked Deepslate Tiles Slab");
 
-        translationBuilder.add(ModBlocks.BRICKS_FENCE,"Bricks Fence");
         translationBuilder.add(ModBlocks.BRICKS_VERTICAL_SLAB,"Vertical Bricks Slab");
 
         translationBuilder.add(ModBlocks.CHISELED_ANDESITE,"Chiseled Andesite");
@@ -199,6 +179,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.CHISELED_ANDESITE_MOSSY_STAIRS,"Mossy Chiseled Andesite Stairs");
         translationBuilder.add(ModBlocks.CHISELED_ANDESITE_MOSSY_VERTICAL_SLAB,"Vertical Mossy Chiseled Andesite Slab");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS,"Andesite Bricks");
+        translationBuilder.add(ModBlocks.ANDESITE_BRICKS_WALL,"Andesite Bricks Wall");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_SLAB,"Andesite Bricks Slab");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_STAIRS,"Andesite Bricks Stairs");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_VERTICAL_SLAB,"Vertical Andesite Bricks Slab");
@@ -207,18 +188,18 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_CRACKED_STAIRS,"Cracked Andesite Bricks Stairs");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_CRACKED_VERTICAL_SLAB,"Vertical Cracked Andesite Bricks Slab");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_MOSSY,"Mossy Andesite Bricks");
+        translationBuilder.add(ModBlocks.ANDESITE_BRICKS_MOSSY_WALL,"Mossy Andesite Bricks Wall");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_MOSSY_SLAB,"Mossy Andesite Bricks Slab");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_MOSSY_STAIRS,"Mossy Andesite Bricks Stairs");
         translationBuilder.add(ModBlocks.ANDESITE_BRICKS_MOSSY_VERTICAL_SLAB,"Vertical Mossy Andesite Bricks Slab");
         translationBuilder.add(ModBlocks.TILES_ANDESITE,"Andesite Tiles");
+        translationBuilder.add(ModBlocks.TILES_ANDESITE_WALL,"Andesite Tiles Wall");
         translationBuilder.add(ModBlocks.TILES_ANDESITE_SLAB,"Andesite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_ANDESITE_STAIRS,"Andesite Tiles Stairs");
-        translationBuilder.add(ModBlocks.TILES_ANDESITE_WALL,"Andesite Tiles Wall");
         translationBuilder.add(ModBlocks.TILES_ANDESITE_VERTICAL_SLAB,"Vertical Andesite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_CRACKED_ANDESITE,"Cracked Andesite Tiles");
         translationBuilder.add(ModBlocks.TILES_CRACKED_ANDESITE_SLAB,"Cracked Andesite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_CRACKED_ANDESITE_STAIRS,"Cracked Andesite Tiles Stairs");
-        translationBuilder.add(ModBlocks.TILES_CRACKED_ANDESITE_WALL,"Cracked Andesite Tiles Wall");
         translationBuilder.add(ModBlocks.TILES_CRACKED_ANDESITE_VERTICAL_SLAB,"Vertical Cracked Andesite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_MOSSY_ANDESITE,"Mossy Andesite Tiles");
         translationBuilder.add(ModBlocks.TILES_MOSSY_ANDESITE_SLAB,"Mossy Andesite Tiles Slab");
@@ -240,6 +221,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.CHISELED_GRANITE_MOSSY_VERTICAL_SLAB,"Vertical Mossy Chiseled Granite Slab");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS,"Granite Bricks");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_SLAB,"Granite Bricks Slab");
+        translationBuilder.add(ModBlocks.GRANITE_BRICKS_WALL,"Granite Bricks Wall");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_STAIRS,"Granite Bricks Stairs");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_VERTICAL_SLAB,"Vertical Granite Bricks Slab");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_CRACKED,"Cracked Granite Bricks");
@@ -248,6 +230,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_CRACKED_VERTICAL_SLAB,"Vertical Cracked Granite Bricks Slab");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_MOSSY,"Mossy Granite Bricks");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_MOSSY_SLAB,"Mossy Granite Bricks Slab");
+        translationBuilder.add(ModBlocks.GRANITE_BRICKS_MOSSY_WALL,"Mossy Granite Bricks Wall");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_MOSSY_STAIRS,"Mossy Granite Bricks Stairs");
         translationBuilder.add(ModBlocks.GRANITE_BRICKS_MOSSY_VERTICAL_SLAB,"Vertical Mossy Granite Bricks Slab");
         translationBuilder.add(ModBlocks.TILES_GRANITE,"Granite Tiles");
@@ -258,7 +241,6 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.TILES_CRACKED_GRANITE,"Cracked Granite Tiles");
         translationBuilder.add(ModBlocks.TILES_CRACKED_GRANITE_SLAB,"Cracked Granite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_CRACKED_GRANITE_STAIRS,"Cracked Granite Tiles Stairs");
-        translationBuilder.add(ModBlocks.TILES_CRACKED_GRANITE_WALL,"Cracked Granite Tiles Wall");
         translationBuilder.add(ModBlocks.TILES_CRACKED_GRANITE_VERTICAL_SLAB,"Vertical Cracked Granite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_MOSSY_GRANITE,"Mossy Granite Tiles");
         translationBuilder.add(ModBlocks.TILES_MOSSY_GRANITE_SLAB,"Mossy Granite Tiles Slab");
@@ -280,6 +262,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.CHISELED_DIORITE_MOSSY_VERTICAL_SLAB,"Vertical Mossy Chiseled Diorite Slab");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS,"Diorite Bricks");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_SLAB,"Diorite Bricks Slab");
+        translationBuilder.add(ModBlocks.DIORITE_BRICKS_WALL,"Diorite Bricks Wall");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_STAIRS,"Diorite Bricks Stairs");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_VERTICAL_SLAB,"Vertical Diorite Bricks Slab");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_CRACKED,"Cracked Diorite Bricks");
@@ -287,6 +270,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_CRACKED_STAIRS,"Cracked Diorite Bricks Stairs");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_CRACKED_VERTICAL_SLAB,"Vertical Cracked Diorite Bricks Slab");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_MOSSY,"Mossy Diorite Bricks");
+        translationBuilder.add(ModBlocks.DIORITE_BRICKS_MOSSY_WALL,"Mossy Diorite Bricks Wall");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_MOSSY_SLAB,"Mossy Diorite Bricks Slab");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_MOSSY_STAIRS,"Mossy Diorite Bricks Stairs");
         translationBuilder.add(ModBlocks.DIORITE_BRICKS_MOSSY_VERTICAL_SLAB,"Vertical Mossy Diorite Bricks Slab");
@@ -298,7 +282,6 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.TILES_CRACKED_DIORITE,"Cracked Diorite Tiles");
         translationBuilder.add(ModBlocks.TILES_CRACKED_DIORITE_SLAB,"Cracked Diorite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_CRACKED_DIORITE_STAIRS,"Cracked Diorite Tiles Stairs");
-        translationBuilder.add(ModBlocks.TILES_CRACKED_DIORITE_WALL,"Cracked Diorite Tiles Wall");
         translationBuilder.add(ModBlocks.TILES_CRACKED_DIORITE_VERTICAL_SLAB,"Vertical Cracked Diorite Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_MOSSY_DIORITE,"Mossy Diorite Tiles");
         translationBuilder.add(ModBlocks.TILES_MOSSY_DIORITE_SLAB,"Mossy Diorite Tiles Slab");
@@ -319,6 +302,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.CHISELED_OBSIDIAN_MOSSY_STAIRS,"Mossy Chiseled Obsidian Stairs");
         translationBuilder.add(ModBlocks.CHISELED_OBSIDIAN_MOSSY_VERTICAL_SLAB,"Vertical Mossy Chiseled Obsidian Slab");
         translationBuilder.add(ModBlocks.OBSIDIAN_BRICKS,"Obsidian Bricks");
+        translationBuilder.add(ModBlocks.OBSIDIAN_BRICKS_WALL,"Obsidian Bricks Wall");
         translationBuilder.add(ModBlocks.OBSIDIAN_BRICKS_SLAB,"Obsidian Bricks Slab");
         translationBuilder.add(ModBlocks.OBSIDIAN_BRICKS_STAIRS,"Obsidian Bricks Stairs");
         translationBuilder.add(ModBlocks.OBSIDIAN_BRICKS_VERTICAL_SLAB,"Vertical Obsidian Bricks Slab");
@@ -334,19 +318,15 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.TILES_OBSIDIAN_SLAB,"Obsidian Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_OBSIDIAN_STAIRS,"Obsidian Tiles Stairs");
         translationBuilder.add(ModBlocks.TILES_OBSIDIAN_WALL,"Obsidian Tiles Wall");
-        translationBuilder.add(ModBlocks.TILES_OBSIDIAN_FENCE,"Obsidian Tiles Fence");
         translationBuilder.add(ModBlocks.TILES_OBSIDIAN_VERTICAL_SLAB,"Vertical Obsidian Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_CRACKED_OBSIDIAN,"Cracked Obsidian Tiles");
         translationBuilder.add(ModBlocks.TILES_CRACKED_OBSIDIAN_SLAB,"Cracked Obsidian Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_CRACKED_OBSIDIAN_STAIRS,"Cracked Obsidian Tiles Stairs");
-        translationBuilder.add(ModBlocks.TILES_CRACKED_OBSIDIAN_WALL,"Cracked Obsidian Tiles Wall");
-        translationBuilder.add(ModBlocks.TILES_CRACKED_OBSIDIAN_FENCE,"Cracked Obsidian Tiles Fence");
         translationBuilder.add(ModBlocks.TILES_CRACKED_OBSIDIAN_VERTICAL_SLAB,"Vertical Cracked Obsidian Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_MOSSY_OBSIDIAN,"Mossy Obsidian Tiles");
         translationBuilder.add(ModBlocks.TILES_MOSSY_OBSIDIAN_SLAB,"Mossy Obsidian Tiles Slab");
         translationBuilder.add(ModBlocks.TILES_MOSSY_OBSIDIAN_STAIRS,"Mossy Obsidian Tiles Stairs");
         translationBuilder.add(ModBlocks.TILES_MOSSY_OBSIDIAN_WALL,"Mossy Obsidian Tiles Wall");
-        translationBuilder.add(ModBlocks.TILES_MOSSY_OBSIDIAN_FENCE,"Mossy Obsidian Tiles Fence");
         translationBuilder.add(ModBlocks.TILES_MOSSY_OBSIDIAN_VERTICAL_SLAB,"Vertical Mossy Obsidian Tiles Slab");
 
         translationBuilder.add(ModBlocks.COBSIDIAN_BRICKS,"Crying Obsidian Bricks");
@@ -448,9 +428,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.VERTICAL_WARPED_PLANK_VERTICAL_SLAB,"Vertical Warped Vertical Slab");
 
         translationBuilder.add(ModBlocks.SEA_LANTERN_SLAB,"Sea Lantern Slab");
-        translationBuilder.add(ModBlocks.SEA_LANTERN_WALL,"Sea Lantern Wall");
         translationBuilder.add(ModBlocks.SEA_LANTERN_STAIRS,"Sea Lantern Stairs");
-        translationBuilder.add(ModBlocks.SEA_LANTERN_FENCE,"Sea Lantern Fence");
         translationBuilder.add(ModBlocks.SEA_LANTERN_VERTICAL_SLAB,"Vertical Sea Lantern Slab");
 
         translationBuilder.add(ModBlocks.SMOOTH_SANDSTONE_WALL,"Smooth Sandstone Wall");
@@ -488,37 +466,29 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_SLAB,"Smooth Stone Bricks Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_STAIRS,"Smooth Stone Bricks Stairs");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_WALL,"Smooth Stone Bricks Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_FENCE,"Smooth Stone Bricks Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_VERTICAL_SLAB,"Vertical Smooth Stone Bricks Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED,"Cracked Smooth Stone Bricks");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_SLAB,"Cracked Smooth Stone Bricks Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_STAIRS,"Cracked Smooth Stone Bricks Stairs");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_WALL,"Cracked Smooth Stone Bricks Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_FENCE,"Cracked Smooth Stone Bricks Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_VERTICAL_SLAB,"Vertical Cracked Smooth Stone Bricks Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY,"Mossy Smooth Stone Bricks");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_SLAB,"Mossy Smooth Stone Bricks Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_STAIRS,"Mossy Smooth Stone Bricks Stairs");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_WALL,"Mossy Smooth Stone Bricks Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_FENCE,"Mossy Smooth Stone Bricks Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_VERTICAL_SLAB,"Vertical Mossy Smooth Stone Bricks Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES,"Smooth Stone Tiles");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_SLAB,"Smooth Stone Tiles Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_STAIRS,"Smooth Stone Tiles Stairs");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_WALL,"Smooth Stone Tiles Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_FENCE,"Smooth Stone Tiles Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_VERTICAL_SLAB,"Vertical Smooth Stone Tiles Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_CRACKED,"Cracked Smooth Stone Tiles");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_CRACKED_SLAB,"Cracked Smooth Stone Tiles Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_CRACKED_STAIRS,"Cracked Smooth Stone Tiles Stairs");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_CRACKED_WALL,"Cracked Smooth Stone Tiles Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_CRACKED_FENCE,"Cracked Smooth Stone Tiles Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_CRACKED_VERTICAL_SLAB,"Vertical Cracked Smooth Stone Tiles Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_MOSSY,"Mossy Smooth Stone Tiles");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_MOSSY_SLAB,"Mossy Smooth Stone Tiles Slab");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_MOSSY_STAIRS,"Mossy Smooth Stone Tiles Stairs");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_MOSSY_WALL,"Mossy Smooth Stone Tiles Wall");
-        translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_MOSSY_FENCE,"Mossy Smooth Stone Tiles Fence");
         translationBuilder.add(ModBlocks.SMOOTH_STONE_TILES_MOSSY_VERTICAL_SLAB,"Vertical Mossy Smooth Stone Tiles Slab");
 
         translationBuilder.add(ModBlocks.NETHERRACK_SLAB,"Netherrack Slab");
@@ -528,10 +498,8 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.NETHERRACK_WALL,"Netherrack Wall");
 
         translationBuilder.add(ModBlocks.NETHER_BRICK_VERTICAL_SLAB,"Nether Bricks Vertical Slab");
-        translationBuilder.add(ModBlocks.CRACKED_NETHER_BRICK_FENCE,"Cracked Nether Bricks Fence");
         translationBuilder.add(ModBlocks.CRACKED_NETHER_BRICK_SLAB,"Cracked Nether Bricks Slab");
         translationBuilder.add(ModBlocks.CRACKED_NETHER_BRICK_STAIRS,"Cracked Nether Bricks Stairs");
-        translationBuilder.add(ModBlocks.CRACKED_NETHER_BRICK_WALL,"Cracked Nether Bricks Wall");
         translationBuilder.add(ModBlocks.CRACKED_NETHER_BRICK_VERTICAL_SLAB,"Cracked Nether Bricks Vertical Slab");
         translationBuilder.add(ModBlocks.CHISELED_NETHER_BRICK_SLAB,"Chiseled Nether Brick Slab");
         translationBuilder.add(ModBlocks.CHISELED_NETHER_BRICK_STAIRS,"Chiseled Nether Brick Stairs");
@@ -541,11 +509,9 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.SMOOTH_BASALT_SLAB,"Smooth Basalt Slab");
         translationBuilder.add(ModBlocks.SMOOTH_BASALT_STAIRS,"Smooth Basalt Stairs");
         translationBuilder.add(ModBlocks.SMOOTH_BASALT_VERTICAL_SLAB,"Smooth Basalt Vertical Slab");
-        translationBuilder.add(ModBlocks.SMOOTH_BASALT_FENCE,"Smooth Basalt Fence");
         translationBuilder.add(ModBlocks.SMOOTH_BASALT_WALL,"Smooth Basalt Wall");
         translationBuilder.add(ModBlocks.BLACKSTONE_VERTICAL_SLAB,"Blackstone Vertical Slab");
         translationBuilder.add(ModBlocks.BLACKSTONE_FENCE,"Blackstone Fence");
-        translationBuilder.add(ModBlocks.GILDED_BLACKSTONE_FENCE,"Gilded Blackstone Fence");
         translationBuilder.add(ModBlocks.GILDED_BLACKSTONE_SLAB,"Gilded Blackstone Slab");
         translationBuilder.add(ModBlocks.GILDED_BLACKSTONE_STAIRS,"Gilded Blackstone Stairs");
         translationBuilder.add(ModBlocks.GILDED_BLACKSTONE_VERTICAL_SLAB,"Gilded Blackstone Vertical Slab");
@@ -558,42 +524,34 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_SLAB,"Calcite Bricks Slab");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_STAIRS,"Calcite Bricks Stairs");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_WALL,"Calcite Bricks Wall");
-        translationBuilder.add(ModBlocks.CALCITE_BRICKS_FENCE,"Calcite Bricks Fence");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_VERTICAL_SLAB,"Calcite Bricks Vertical Slab");
 
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_CRACKED,"Cracked Calcite Bricks");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_CRACKED_SLAB,"Cracked Calcite Bricks Slab");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_CRACKED_STAIRS,"Cracked Calcite Bricks Stairs");
-        translationBuilder.add(ModBlocks.CALCITE_BRICKS_CRACKED_WALL,"Cracked Calcite Bricks Wall");
-        translationBuilder.add(ModBlocks.CALCITE_BRICKS_CRACKED_FENCE,"Cracked Calcite Bricks Fence");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_CRACKED_VERTICAL_SLAB,"Cracked Calcite Bricks Vertical Slab");
 
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_MOSSY,"Mossy Calcite Bricks");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_MOSSY_SLAB,"Mossy Calcite Bricks Slab");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_MOSSY_STAIRS,"Mossy Calcite Bricks Stairs");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_MOSSY_WALL,"Mossy Calcite Bricks Wall");
-        translationBuilder.add(ModBlocks.CALCITE_BRICKS_MOSSY_FENCE,"Mossy Calcite Bricks Fence");
         translationBuilder.add(ModBlocks.CALCITE_BRICKS_MOSSY_VERTICAL_SLAB,"Mossy Calcite Bricks Vertical Slab");
 
         translationBuilder.add(ModBlocks.CALCITE_TILES,"Calcite Tiles");
         translationBuilder.add(ModBlocks.CALCITE_TILES_SLAB,"Calcite Tiles Slab");
         translationBuilder.add(ModBlocks.CALCITE_TILES_STAIRS,"Calcite Tiles Stairs");
         translationBuilder.add(ModBlocks.CALCITE_TILES_WALL,"Calcite Tiles Wall");
-        translationBuilder.add(ModBlocks.CALCITE_TILES_FENCE,"Calcite Tiles Fence");
         translationBuilder.add(ModBlocks.CALCITE_TILES_VERTICAL_SLAB,"Calcite Tiles Vertical Slab");
 
         translationBuilder.add(ModBlocks.CALCITE_TILES_CRACKED,"Cracked Calcite Tiles");
         translationBuilder.add(ModBlocks.CALCITE_TILES_CRACKED_SLAB,"Cracked Calcite Tiles Slab");
         translationBuilder.add(ModBlocks.CALCITE_TILES_CRACKED_STAIRS,"Cracked Calcite Tiles Stairs");
-        translationBuilder.add(ModBlocks.CALCITE_TILES_CRACKED_WALL,"Cracked Calcite Tiles Wall");
-        translationBuilder.add(ModBlocks.CALCITE_TILES_CRACKED_FENCE,"Cracked Calcite Tiles Fence");
         translationBuilder.add(ModBlocks.CALCITE_TILES_CRACKED_VERTICAL_SLAB,"Cracked Calcite Tiles Vertical Slab");
 
         translationBuilder.add(ModBlocks.CALCITE_TILES_MOSSY,"Mossy Calcite Tiles");
         translationBuilder.add(ModBlocks.CALCITE_TILES_MOSSY_SLAB,"Mossy Calcite Tiles Slab");
         translationBuilder.add(ModBlocks.CALCITE_TILES_MOSSY_STAIRS,"Mossy Calcite Tiles Stairs");
         translationBuilder.add(ModBlocks.CALCITE_TILES_MOSSY_WALL,"Mossy Calcite Tiles Wall");
-        translationBuilder.add(ModBlocks.CALCITE_TILES_MOSSY_FENCE,"Mossy Calcite Tiles Fence");
         translationBuilder.add(ModBlocks.CALCITE_TILES_MOSSY_VERTICAL_SLAB,"Mossy Calcite Tiles Vertical Slab");
 
         translationBuilder.add(ModBlocks.CHISELED_CALCITE,"Chiseled Calcite");
@@ -615,42 +573,34 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.TUFF_BRICKS_SLAB,"Tuff Bricks Slab");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_STAIRS,"Tuff Bricks Stairs");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_WALL,"Tuff Bricks Wall");
-        translationBuilder.add(ModBlocks.TUFF_BRICKS_FENCE,"Tuff Bricks Fence");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_VERTICAL_SLAB,"Tuff Bricks Vertical Slab");
 
         translationBuilder.add(ModBlocks.TUFF_BRICKS_CRACKED,"Cracked Tuff Bricks");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_CRACKED_SLAB,"Cracked Tuff Bricks Slab");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_CRACKED_STAIRS,"Cracked Tuff Bricks Stairs");
-        translationBuilder.add(ModBlocks.TUFF_BRICKS_CRACKED_WALL,"Cracked Tuff Bricks Wall");
-        translationBuilder.add(ModBlocks.TUFF_BRICKS_CRACKED_FENCE,"Cracked Tuff Bricks Fence");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_CRACKED_VERTICAL_SLAB,"Cracked Tuff Bricks Vertical Slab");
 
         translationBuilder.add(ModBlocks.TUFF_BRICKS_MOSSY,"Mossy Tuff Bricks");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_MOSSY_SLAB,"Mossy Tuff Bricks Slab");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_MOSSY_STAIRS,"Mossy Tuff Bricks Stairs");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_MOSSY_WALL,"Mossy Tuff Bricks Wall");
-        translationBuilder.add(ModBlocks.TUFF_BRICKS_MOSSY_FENCE,"Mossy Tuff Bricks Fence");
         translationBuilder.add(ModBlocks.TUFF_BRICKS_MOSSY_VERTICAL_SLAB,"Mossy Tuff Bricks Vertical Slab");
 
         translationBuilder.add(ModBlocks.TUFF_TILES,"Tuff Tiles");
         translationBuilder.add(ModBlocks.TUFF_TILES_SLAB,"Tuff Tiles Slab");
         translationBuilder.add(ModBlocks.TUFF_TILES_STAIRS,"Tuff Tiles Stairs");
         translationBuilder.add(ModBlocks.TUFF_TILES_WALL,"Tuff Tiles Wall");
-        translationBuilder.add(ModBlocks.TUFF_TILES_FENCE,"Tuff Tiles Fence");
         translationBuilder.add(ModBlocks.TUFF_TILES_VERTICAL_SLAB,"Tuff Tiles Vertical Slab");
 
         translationBuilder.add(ModBlocks.TUFF_TILES_CRACKED,"Cracked Tuff Tiles");
         translationBuilder.add(ModBlocks.TUFF_TILES_CRACKED_SLAB,"Cracked Tuff Tiles Slab");
         translationBuilder.add(ModBlocks.TUFF_TILES_CRACKED_STAIRS,"Cracked Tuff Tiles Stairs");
-        translationBuilder.add(ModBlocks.TUFF_TILES_CRACKED_WALL,"Cracked Tuff Tiles Wall");
-        translationBuilder.add(ModBlocks.TUFF_TILES_CRACKED_FENCE,"Cracked Tuff Tiles Fence");
         translationBuilder.add(ModBlocks.TUFF_TILES_CRACKED_VERTICAL_SLAB,"Cracked Tuff Tiles Vertical Slab");
 
         translationBuilder.add(ModBlocks.TUFF_TILES_MOSSY,"Mossy Tuff Tiles");
         translationBuilder.add(ModBlocks.TUFF_TILES_MOSSY_SLAB,"Mossy Tuff Tiles Slab");
         translationBuilder.add(ModBlocks.TUFF_TILES_MOSSY_STAIRS,"Mossy Tuff Tiles Stairs");
         translationBuilder.add(ModBlocks.TUFF_TILES_MOSSY_WALL,"Mossy Tuff Tiles Wall");
-        translationBuilder.add(ModBlocks.TUFF_TILES_MOSSY_FENCE,"Mossy Tuff Tiles Fence");
         translationBuilder.add(ModBlocks.TUFF_TILES_MOSSY_VERTICAL_SLAB,"Mossy Tuff Tiles Vertical Slab");
 
         translationBuilder.add(ModBlocks.CHISELED_TUFF,"Chiseled Tuff");
@@ -675,7 +625,6 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_SLAB,"Cracked Polished Blackstone Brick Slab");
         translationBuilder.add(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_STAIRS,"Cracked Polished Blackstone Brick Stairs");
         translationBuilder.add(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB,"Cracked Polished Blackstone Brick Vertical Slab");
-        translationBuilder.add(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_WALL,"Cracked Polished Blackstone Brick Wall");
 
         translationBuilder.add(ModBlocks.PURPUR_WALL,"Purpur Wall");
         translationBuilder.add(ModBlocks.PURPUR_VERTICAL_SLAB,"Purpur Vertical Slab");
@@ -693,6 +642,7 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.SMOOTH_QUARTZ_WALL,"Smooth Quartz Wall");
 
         translationBuilder.add(ModBlocks.AMETHYST_WALL,"Amethyst Wall");
+        translationBuilder.add(ModBlocks.AMETHYST_FENCE,"Amethyst Fence");
         translationBuilder.add(ModBlocks.AMETHYST_STAIRS,"Amethyst Stairs");
         translationBuilder.add(ModBlocks.AMETHYST_SLAB,"Amethyst Slab");
         translationBuilder.add(ModBlocks.AMETHYST_VERTICAL_SLAB,"Amethyst Vertical Slab");
@@ -1001,6 +951,12 @@ public class EnglishLanguageProvider extends FabricLanguageProvider {
         translationBuilder.add(ModBlocks.SMOOTH_WARPED_SLAB,"Smooth Warped Slab");
         translationBuilder.add(ModBlocks.SMOOTH_WARPED_V_SLAB,"Smooth Warped Vertical Slab");
         translationBuilder.add(ModBlocks.SMOOTH_WARPED_STAIR,"Smooth Warped Stairs");
+
+        translationBuilder.add(ModBlocks.BEDROCK_SLAB,"Bedrock Slab");
+        translationBuilder.add(ModBlocks.BEDROCK_STAIR,"Bedrock Stairs");
+        translationBuilder.add(ModBlocks.BEDROCK_V_SLAB,"Bedrock Vertical Slab");
+        translationBuilder.add(ModBlocks.BEDROCK_FENCE,"Bedrock Fence");
+        translationBuilder.add(ModBlocks.BEDROCK_WALL,"Bedrock Wall");
 
 
         translationBuilder.add(ModItems.STONE_BRICK, "Stone Brick");

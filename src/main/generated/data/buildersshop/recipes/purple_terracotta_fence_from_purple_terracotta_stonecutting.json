@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "count": 1,
-  "ingredient": {
-    "item": "minecraft:purple_terracotta"
-  },
-  "result": "buildersshop:purple_terracotta_fence"
-}

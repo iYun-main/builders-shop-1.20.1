@@ -121,21 +121,20 @@ public class ModBlocks {
     public static final Block ANDESITE_BRICKS_STAIRS = registerBlock("andesite_bricks_stairs", new StairsBlock(ModBlocks.ANDESITE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_SLAB = registerBlock("andesite_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_VERTICAL_SLAB = registerBlock("andesite_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
-    public static final Block ANDESITE_BRICKS_FENCE = registerBlock("andesite_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(ANDESITE)));
 
     public static final Block ANDESITE_BRICKS_CRACKED = registerBlock("andesite_bricks_cracked", new Block(FabricBlockSettings.copyOf(ANDESITE)));
-    public static final Block ANDESITE_BRICKS_CRACKED_WALL = registerBlock("andesite_bricks_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_CRACKED_SLAB = registerBlock("andesite_bricks_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_CRACKED_VERTICAL_SLAB = registerBlock("andesite_bricks_cracked_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_CRACKED_STAIRS = registerBlock("andesite_bricks_cracked_stairs", new StairsBlock(ModBlocks.ANDESITE_BRICKS_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(ANDESITE)));
-    public static final Block ANDESITE_BRICKS_CRACKED_FENCE = registerBlock("andesite_bricks_cracked_fence", new FenceBlock(FabricBlockSettings.copyOf(ANDESITE)));
 
     public static final Block ANDESITE_BRICKS_MOSSY = registerBlock("andesite_bricks_mossy", new Block(FabricBlockSettings.copyOf(ANDESITE)));
+    public static final Block ANDESITE_BRICKS_MOSSY_WALL = registerBlock("andesite_bricks_mossy_wall", new WallBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_MOSSY_STAIRS = registerBlock("andesite_bricks_mossy_stairs", new StairsBlock(ModBlocks.ANDESITE_BRICKS_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_MOSSY_SLAB = registerBlock("andesite_bricks_mossy_slab", new SlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_BRICKS_MOSSY_VERTICAL_SLAB = registerBlock("andesite_bricks_mossy_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
 
     public static final Block DIORITE_BRICKS = registerBlock("diorite_bricks", new Block(FabricBlockSettings.copyOf(DIORITE)));
+    public static final Block DIORITE_BRICKS_WALL = registerBlock("diorite_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_BRICKS_VERTICAL_SLAB = registerBlock("diorite_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_BRICKS_SLAB = registerBlock("diorite_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_BRICKS_STAIRS = registerBlock("diorite_bricks_stairs", new StairsBlock(ModBlocks.DIORITE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(DIORITE)));
@@ -146,20 +145,18 @@ public class ModBlocks {
     public static final Block DIORITE_BRICKS_CRACKED_STAIRS = registerBlock("diorite_bricks_cracked_stairs", new StairsBlock(ModBlocks.DIORITE_BRICKS_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(DIORITE)));
 
     public static final Block DIORITE_BRICKS_MOSSY = registerBlock("diorite_bricks_mossy", new Block(FabricBlockSettings.copyOf(DIORITE)));
+    public static final Block DIORITE_BRICKS_MOSSY_WALL = registerBlock("diorite_bricks_mossy_wall", new WallBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_BRICKS_MOSSY_VERTICAL_SLAB = registerBlock("diorite_bricks_mossy_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_BRICKS_MOSSY_STAIRS = registerBlock("diorite_bricks_mossy_stairs", new StairsBlock(ModBlocks.DIORITE_BRICKS_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_BRICKS_MOSSY_SLAB = registerBlock("diorite_bricks_mossy_slab", new SlabBlock(FabricBlockSettings.copyOf(DIORITE)));
 
     public static final Block GRANITE_BRICKS = registerBlock("granite_bricks", new Block(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_WALL = registerBlock("granite_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(GRANITE)));
-    public static final Block GRANITE_BRICKS_FENCE = registerBlock("granite_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_SLAB = registerBlock("granite_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_STAIRS = registerBlock("granite_bricks_stairs", new StairsBlock(ModBlocks.GRANITE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_VERTICAL_SLAB = registerBlock("granite_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GRANITE)));
 
     public static final Block GRANITE_BRICKS_CRACKED = registerBlock("granite_bricks_cracked", new Block(FabricBlockSettings.copyOf(GRANITE)));
-    public static final Block GRANITE_BRICKS_CRACKED_FENCE = registerBlock("granite_bricks_cracked_fence", new FenceBlock(FabricBlockSettings.copyOf(GRANITE)));
-    public static final Block GRANITE_BRICKS_CRACKED_WALL = registerBlock("granite_bricks_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_CRACKED_SLAB = registerBlock("granite_bricks_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_CRACKED_STAIRS = registerBlock("granite_bricks_cracked_stairs", new StairsBlock(ModBlocks.GRANITE_BRICKS_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(GRANITE_BRICKS_CRACKED)));
     public static final Block GRANITE_BRICKS_CRACKED_VERTICAL_SLAB = registerBlock("granite_bricks_cracked_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GRANITE)));
@@ -167,11 +164,11 @@ public class ModBlocks {
     public static final Block GRANITE_BRICKS_MOSSY = registerBlock("granite_bricks_mossy", new Block(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_MOSSY_STAIRS = registerBlock("granite_bricks_mossy_stairs", new StairsBlock(Blocks.GRANITE.getDefaultState(),FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_MOSSY_SLAB = registerBlock("granite_bricks_mossy_slab", new SlabBlock(FabricBlockSettings.copyOf(GRANITE)));
-    public static final Block GRANITE_BRICKS_MOSSY_FENCE = registerBlock("granite_bricks_mossy_fence", new FenceBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_MOSSY_WALL = registerBlock("granite_bricks_mossy_wall", new WallBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_BRICKS_MOSSY_VERTICAL_SLAB = registerBlock("granite_bricks_mossy_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GRANITE)));
 
     public static final Block OBSIDIAN_BRICKS = registerBlock("obsidian_bricks", new Block(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
+    public static final Block OBSIDIAN_BRICKS_WALL = registerBlock("obsidian_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block OBSIDIAN_BRICKS_SLAB = registerBlock("obsidian_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block OBSIDIAN_BRICKS_STAIRS = registerBlock("obsidian_bricks_stairs", new StairsBlock(ModBlocks.OBSIDIAN_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block OBSIDIAN_BRICKS_VERTICAL_SLAB = registerBlock("obsidian_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
@@ -278,26 +275,19 @@ public class ModBlocks {
     public static final Block PINK_WOOL_VERTICAL_SLAB = registerBlock("pink_wool_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(PINK_WOOL)));
     public static final Block PINK_WOOL_STAIRS = registerBlock("pink_wool_stairs", new StairsBlock(Blocks.PINK_WOOL.getDefaultState(),FabricBlockSettings.copyOf(Blocks.PINK_WOOL)));
 
-    public static final Block COBBLESTONE_FENCE = registerBlock("cobblestone_fence", new FenceBlock(FabricBlockSettings.copyOf(COBBLESTONE)));
     public static final Block COBBLESTONE_VERTICAL_SLAB = registerBlock("cobblestone_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(COBBLESTONE)));
 
-    public static final Block MOSSY_COBBLESTONE_FENCE = registerBlock("mossy_cobblestone_fence", new FenceBlock(FabricBlockSettings.copyOf(MOSSY_COBBLESTONE)));
     public static final Block MOSSY_COBBLESTONE_VERTICAL_SLAB = registerBlock("mossy_cobblestone_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(MOSSY_COBBLESTONE)));
 
-    public static final Block SMOOTH_STONE_FENCE = registerBlock("smooth_stone_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_STAIRS = registerBlock("smooth_stone_stairs", new StairsBlock(Blocks.SMOOTH_STONE.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_WALL = registerBlock("smooth_stone_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_VERTICAL_SLAB = registerBlock("smooth_stone_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
 
     public static final Block STONE_BRICKS_VERTICAL_SLAB = registerBlock("stone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(STONE_BRICKS)));
-    public static final Block STONE_BRICKS_FENCE = registerBlock("stone_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(STONE_BRICKS)));
 
     public static final Block STONE_WALL = registerBlock("stone_wall", new WallBlock(FabricBlockSettings.copyOf(STONE)));
-    public static final Block STONE_FENCE = registerBlock("stone_fence", new FenceBlock(FabricBlockSettings.copyOf(STONE)));
     public static final Block STONE_VERTICAL_SLAB = registerBlock("stone_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(STONE)));
 
-    public static final Block CRACKED_STONE_BRICKS_WALL = registerBlock("cracked_stone_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(CRACKED_STONE_BRICKS)));
-    public static final Block CRACKED_STONE_BRICKS_FENCE = registerBlock("cracked_stone_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(CRACKED_STONE_BRICKS)));
     public static final Block CRACKED_STONE_BRICKS_VERTICAL_SLAB = registerBlock("cracked_stone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CRACKED_STONE_BRICKS)));
     public static final Block CRACKED_STONE_BRICKS_SLAB = registerBlock("cracked_stone_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(CRACKED_STONE_BRICKS)));
     public static final Block CRACKED_STONE_BRICKS_STAIRS = registerBlock("cracked_stone_bricks_stairs", new StairsBlock(Blocks.CRACKED_STONE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(CRACKED_STONE_BRICKS)));
@@ -306,50 +296,37 @@ public class ModBlocks {
     public static final Block CHISELED_STONE_BRICKS_VERTICAL_SLAB = registerBlock("chiseled_stone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CHISELED_STONE_BRICKS)));
     public static final Block CHISELED_STONE_BRICKS_STAIRS = registerBlock("chiseled_stone_bricks_stairs", new StairsBlock(Blocks.CHISELED_STONE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(CHISELED_STONE_BRICKS)));
 
-    public static final Block MOSSY_STONE_BRICKS_FENCE = registerBlock("mossy_stone_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(MOSSY_STONE_BRICKS)));
     public static final Block MOSSY_STONE_BRICKS_VERTICAL_SLAB = registerBlock("mossy_stone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(MOSSY_STONE_BRICKS)));
 
-    public static final Block GRANITE_FENCE = registerBlock("granite_fence", new FenceBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block GRANITE_VERTICAL_SLAB = registerBlock("granite_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GRANITE)));
 
-    public static final Block DIORITE_FENCE = registerBlock("diorite_fence", new FenceBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block DIORITE_VERTICAL_SLAB = registerBlock("diorite_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DIORITE)));
 
-    public static final Block ANDESITE_FENCE = registerBlock("andesite_fence", new FenceBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block ANDESITE_VERTICAL_SLAB = registerBlock("andesite_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
 
-    public static final Block COBBLED_DEEPSLATE_FENCE = registerBlock("cobbled_deepslate_fence", new FenceBlock(FabricBlockSettings.copyOf(COBBLED_DEEPSLATE)));
     public static final Block COBBLED_DEEPSLATE_VERTICAL_SLAB = registerBlock("cobbled_deepslate_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(COBBLED_DEEPSLATE)));
 
     public static final Block CHISELED_DEEPSLATE_SLAB = registerBlock("chiseled_deepslate_slab", new SlabBlock(FabricBlockSettings.copyOf(CHISELED_DEEPSLATE)));
     public static final Block CHISELED_DEEPSLATE_STAIRS = registerBlock("chiseled_deepslate_stairs", new StairsBlock(Blocks.CHISELED_DEEPSLATE.getDefaultState(),FabricBlockSettings.copyOf(CHISELED_DEEPSLATE)));
     public static final Block CHISELED_DEEPSLATE_VERTICAL_SLAB = registerBlock("chiseled_deepslate_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CHISELED_DEEPSLATE)));
 
-    public static final Block POLISHED_DEEPSLATE_FENCE = registerBlock("polished_deepslate_fence", new FenceBlock(FabricBlockSettings.copyOf(POLISHED_DEEPSLATE)));
     public static final Block POLISHED_DEEPSLATE_VERTICAL_SLAB = registerBlock("polished_deepslate_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(POLISHED_DEEPSLATE)));
 
-    public static final Block DEEPSLATE_BRICKS_FENCE = registerBlock("deepslate_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(DEEPSLATE_BRICKS)));
     public static final Block DEEPSLATE_BRICKS_VERTICAL_SLAB = registerBlock("deepslate_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DEEPSLATE_BRICKS)));
 
-    public static final Block CRACKED_DEEPSLATE_BRICKS_FENCE = registerBlock("cracked_deepslate_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_BRICKS)));
-    public static final Block CRACKED_DEEPSLATE_BRICKS_WALL = registerBlock("cracked_deepslate_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_BRICKS)));
     public static final Block CRACKED_DEEPSLATE_BRICKS_SLAB = registerBlock("cracked_deepslate_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_BRICKS)));
     public static final Block CRACKED_DEEPSLATE_BRICKS_STAIRS = registerBlock("cracked_deepslate_bricks_stairs", new StairsBlock(Blocks.CRACKED_DEEPSLATE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_BRICKS)));
     public static final Block CRACKED_DEEPSLATE_BRICKS_VERTICAL_SLAB = registerBlock("cracked_deepslate_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_BRICKS)));
 
-    public static final Block DEEPSLATE_TILES_FENCE = registerBlock("deepslate_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(DEEPSLATE_TILES)));
     public static final Block DEEPSLATE_TILES_WALL = registerBlock("deepslate_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(DEEPSLATE_TILES)));
     public static final Block DEEPSLATE_TILES_SLAB = registerBlock("deepslate_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(DEEPSLATE_TILES)));
     public static final Block DEEPSLATE_TILES_STAIRS = registerBlock("deepslate_tiles_stairs", new StairsBlock(Blocks.DEEPSLATE_TILES.getDefaultState(),FabricBlockSettings.copyOf(DEEPSLATE_TILES)));
     public static final Block DEEPSLATE_TILES_VERTICAL_SLAB = registerBlock("deepslate_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DEEPSLATE_TILES)));
 
-    public static final Block CRACKED_DEEPSLATE_TILES_FENCE = registerBlock("cracked_deepslate_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_TILES)));
-    public static final Block CRACKED_DEEPSLATE_TILES_WALL = registerBlock("cracked_deepslate_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_TILES)));
     public static final Block CRACKED_DEEPSLATE_TILES_SLAB = registerBlock("cracked_deepslate_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_TILES)));
     public static final Block CRACKED_DEEPSLATE_TILES_STAIRS = registerBlock("cracked_deepslate_tiles_stairs", new StairsBlock(Blocks.CRACKED_DEEPSLATE_TILES.getDefaultState(),FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_TILES)));
     public static final Block CRACKED_DEEPSLATE_TILES_VERTICAL_SLAB = registerBlock("cracked_deepslate_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CRACKED_DEEPSLATE_TILES)));
 
-    public static final Block BRICKS_FENCE = registerBlock("bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(BRICKS)));
     public static final Block BRICKS_VERTICAL_SLAB = registerBlock("bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(BRICKS)));
 
     public static final Block CHISELED_ANDESITE = registerBlock("andesite_chiseled", new Block(FabricBlockSettings.copyOf(ANDESITE)));
@@ -374,7 +351,6 @@ public class ModBlocks {
     public static final Block TILES_ANDESITE_VERTICAL_SLAB = registerBlock("vertical_andesite_tiles_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
 
     public static final Block TILES_CRACKED_ANDESITE = registerBlock("andesite_tiles_cracked", new Block(FabricBlockSettings.copyOf(ANDESITE)));
-    public static final Block TILES_CRACKED_ANDESITE_WALL = registerBlock("andesite_tiles_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block TILES_CRACKED_ANDESITE_STAIRS = registerBlock("andesite_tiles_cracked_stairs", new StairsBlock(ModBlocks.TILES_CRACKED_ANDESITE.getDefaultState(),FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block TILES_CRACKED_ANDESITE_SLAB = registerBlock("andesite_tiles_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
     public static final Block TILES_CRACKED_ANDESITE_VERTICAL_SLAB = registerBlock("vertical_andesite_tiles_cracked_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(ANDESITE)));
@@ -392,7 +368,6 @@ public class ModBlocks {
     public static final Block TILES_DIORITE_VERTICAL_SLAB = registerBlock("vertical_diorite_tiles_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DIORITE)));
 
     public static final Block TILES_CRACKED_DIORITE = registerBlock("diorite_tiles_cracked", new Block(FabricBlockSettings.copyOf(DIORITE)));
-    public static final Block TILES_CRACKED_DIORITE_WALL = registerBlock("diorite_tiles_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block TILES_CRACKED_DIORITE_STAIRS = registerBlock("diorite_tiles_cracked_stairs", new StairsBlock(ModBlocks.TILES_CRACKED_DIORITE.getDefaultState(),FabricBlockSettings.copyOf(DIORITE)));
     public static final Block TILES_CRACKED_DIORITE_SLAB = registerBlock("diorite_tiles_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(DIORITE)));
     public static final Block TILES_CRACKED_DIORITE_VERTICAL_SLAB = registerBlock("vertical_diorite_tiles_cracked_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(DIORITE)));
@@ -425,7 +400,6 @@ public class ModBlocks {
     public static final Block TILES_GRANITE_VERTICAL_SLAB = registerBlock("vertical_granite_tiles_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GRANITE)));
 
     public static final Block TILES_CRACKED_GRANITE = registerBlock("granite_tiles_cracked", new Block(FabricBlockSettings.copyOf(GRANITE)));
-    public static final Block TILES_CRACKED_GRANITE_WALL = registerBlock("granite_tiles_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block TILES_CRACKED_GRANITE_STAIRS = registerBlock("granite_tiles_cracked_stairs", new StairsBlock(ModBlocks.TILES_CRACKED_GRANITE.getDefaultState(),FabricBlockSettings.copyOf(GRANITE)));
     public static final Block TILES_CRACKED_GRANITE_SLAB = registerBlock("granite_tiles_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(GRANITE)));
     public static final Block TILES_CRACKED_GRANITE_VERTICAL_SLAB = registerBlock("vertical_granite_tiles_cracked_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GRANITE)));
@@ -453,21 +427,17 @@ public class ModBlocks {
 
     public static final Block TILES_OBSIDIAN = registerBlock("obsidian_tiles", new Block(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_OBSIDIAN_WALL = registerBlock("obsidian_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
-    public static final Block TILES_OBSIDIAN_FENCE = registerBlock("obsidian_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_OBSIDIAN_STAIRS = registerBlock("obsidian_tiles_stairs", new StairsBlock(ModBlocks.TILES_OBSIDIAN.getDefaultState(),FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_OBSIDIAN_SLAB = registerBlock("obsidian_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_OBSIDIAN_VERTICAL_SLAB = registerBlock("vertical_obsidian_tiles_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
 
     public static final Block TILES_CRACKED_OBSIDIAN = registerBlock("obsidian_tiles_cracked", new Block(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
-    public static final Block TILES_CRACKED_OBSIDIAN_WALL = registerBlock("obsidian_tiles_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
-    public static final Block TILES_CRACKED_OBSIDIAN_FENCE = registerBlock("obsidian_tiles_cracked_fence", new FenceBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_CRACKED_OBSIDIAN_STAIRS = registerBlock("obsidian_tiles_cracked_stairs", new StairsBlock(ModBlocks.TILES_CRACKED_OBSIDIAN.getDefaultState(),FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_CRACKED_OBSIDIAN_SLAB = registerBlock("obsidian_tiles_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_CRACKED_OBSIDIAN_VERTICAL_SLAB = registerBlock("vertical_obsidian_tiles_cracked_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
 
     public static final Block TILES_MOSSY_OBSIDIAN = registerBlock("obsidian_tiles_mossy", new Block(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_MOSSY_OBSIDIAN_WALL = registerBlock("obsidian_tiles_mossy_wall", new WallBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
-    public static final Block TILES_MOSSY_OBSIDIAN_FENCE = registerBlock("obsidian_tiles_mossy_fence", new FenceBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_MOSSY_OBSIDIAN_STAIRS = registerBlock("obsidian_tiles_mossy_stairs", new StairsBlock(ModBlocks.TILES_MOSSY_OBSIDIAN.getDefaultState(),FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_MOSSY_OBSIDIAN_SLAB = registerBlock("obsidian_tiles_mossy_slab", new SlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
     public static final Block TILES_MOSSY_OBSIDIAN_VERTICAL_SLAB = registerBlock("vertical_obsidian_tiles_mossy_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
@@ -493,21 +463,17 @@ public class ModBlocks {
     public static final Block CHISELED_COBSIDIAN_RUNIC_VERTICAL_SLAB = registerBlock("vertical_crying_obsidian_chiseled_runic_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CRYING_OBSIDIAN).pistonBehavior(PistonBehavior.BLOCK)));
 
     public static final Block SMOOTH_STONE_BRICKS = registerBlock("smooth_stone_bricks", new Block(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_BRICKS_FENCE = registerBlock("smooth_stone_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_WALL = registerBlock("smooth_stone_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_SLAB = registerBlock("smooth_stone_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_STAIRS = registerBlock("smooth_stone_bricks_stairs", new StairsBlock(ModBlocks.SMOOTH_STONE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_VERTICAL_SLAB = registerBlock("smooth_stone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
 
     public static final Block SMOOTH_STONE_BRICKS_CRACKED = registerBlock("smooth_stone_bricks_cracked", new Block(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_BRICKS_CRACKED_FENCE = registerBlock("smooth_stone_bricks_cracked_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_BRICKS_CRACKED_WALL = registerBlock("smooth_stone_bricks_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_CRACKED_SLAB = registerBlock("smooth_stone_bricks_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_CRACKED_STAIRS = registerBlock("smooth_stone_bricks_cracked_stairs", new StairsBlock(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_CRACKED_VERTICAL_SLAB = registerBlock("smooth_stone_bricks_cracked_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
 
     public static final Block SMOOTH_STONE_BRICKS_MOSSY = registerBlock("smooth_stone_bricks_mossy", new Block(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_BRICKS_MOSSY_FENCE = registerBlock("smooth_stone_bricks_mossy_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_MOSSY_WALL = registerBlock("smooth_stone_bricks_mossy_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_MOSSY_SLAB = registerBlock("smooth_stone_bricks_mossy_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_BRICKS_MOSSY_STAIRS = registerBlock("smooth_stone_bricks_mossy_stairs", new StairsBlock(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
@@ -529,21 +495,17 @@ public class ModBlocks {
     public static final Block SMOOTH_STONE_CHISELED_MOSSY_VERTICAL_SLAB = registerBlock("smooth_stone_chiseled_mossy_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
 
     public static final Block SMOOTH_STONE_TILES = registerBlock("smooth_stone_tiles", new Block(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_TILES_FENCE = registerBlock("smooth_stone_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_WALL = registerBlock("smooth_stone_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_SLAB = registerBlock("smooth_stone_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_STAIRS = registerBlock("smooth_stone_tiles_stairs", new StairsBlock(ModBlocks.SMOOTH_STONE_TILES.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_VERTICAL_SLAB = registerBlock("smooth_stone_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
 
     public static final Block SMOOTH_STONE_TILES_CRACKED = registerBlock("smooth_stone_tiles_cracked", new Block(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_TILES_CRACKED_FENCE = registerBlock("smooth_stone_tiles_cracked_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_TILES_CRACKED_WALL = registerBlock("smooth_stone_tiles_cracked_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_CRACKED_SLAB = registerBlock("smooth_stone_tiles_cracked_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_CRACKED_STAIRS = registerBlock("smooth_stone_tiles_cracked_stairs", new StairsBlock(ModBlocks.SMOOTH_STONE_TILES_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_CRACKED_VERTICAL_SLAB = registerBlock("smooth_stone_tiles_cracked_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
 
     public static final Block SMOOTH_STONE_TILES_MOSSY = registerBlock("smooth_stone_tiles_mossy", new Block(FabricBlockSettings.copyOf(SMOOTH_STONE)));
-    public static final Block SMOOTH_STONE_TILES_MOSSY_FENCE = registerBlock("smooth_stone_tiles_mossy_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_MOSSY_WALL = registerBlock("smooth_stone_tiles_mossy_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_MOSSY_SLAB = registerBlock("smooth_stone_tiles_mossy_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_STONE)));
     public static final Block SMOOTH_STONE_TILES_MOSSY_STAIRS = registerBlock("smooth_stone_tiles_mossy_stairs", new StairsBlock(ModBlocks.SMOOTH_STONE_TILES_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_STONE)));
@@ -557,8 +519,6 @@ public class ModBlocks {
 
     public static final Block SEA_LANTERN_SLAB = registerBlock("sea_lantern_slab", new SlabBlock(FabricBlockSettings.copyOf(SEA_LANTERN)));
     public static final Block SEA_LANTERN_VERTICAL_SLAB = registerBlock("sea_lantern_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SEA_LANTERN)));
-    public static final Block SEA_LANTERN_WALL = registerBlock("sea_lantern_wall", new WallBlock(FabricBlockSettings.copyOf(SEA_LANTERN)));
-    public static final Block SEA_LANTERN_FENCE = registerBlock("sea_lantern_fence", new FenceBlock(FabricBlockSettings.copyOf(SEA_LANTERN)));
     public static final Block SEA_LANTERN_STAIRS = registerBlock("sea_lantern_stairs", new StairsBlock(SEA_LANTERN.getDefaultState(),FabricBlockSettings.copyOf(SEA_LANTERN)));
 
     public static final Block PRISMARINE_FENCE = registerBlock("prismarine_fence", new FenceBlock(FabricBlockSettings.copyOf(PRISMARINE)));
@@ -583,8 +543,6 @@ public class ModBlocks {
     public static final Block CRACKED_NETHER_BRICK_VERTICAL_SLAB = registerBlock("cracked_nether_brick_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CRACKED_NETHER_BRICKS)));
     public static final Block CRACKED_NETHER_BRICK_STAIRS = registerBlock("cracked_nether_brick_stairs", new StairsBlock(CRACKED_NETHER_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(CRACKED_NETHER_BRICKS)));
     public static final Block CRACKED_NETHER_BRICK_SLAB = registerBlock("cracked_nether_brick_slab", new SlabBlock(FabricBlockSettings.copyOf(CRACKED_NETHER_BRICKS)));
-    public static final Block CRACKED_NETHER_BRICK_FENCE = registerBlock("cracked_nether_brick_fence", new FenceBlock(FabricBlockSettings.copyOf(CRACKED_NETHER_BRICKS)));
-    public static final Block CRACKED_NETHER_BRICK_WALL = registerBlock("cracked_nether_brick_wall", new WallBlock(FabricBlockSettings.copyOf(CRACKED_NETHER_BRICKS)));
 
     public static final Block CHISELED_NETHER_BRICK_SLAB = registerBlock("chiseled_nether_brick_slab", new SlabBlock(FabricBlockSettings.copyOf(CHISELED_NETHER_BRICKS)));
     public static final Block CHISELED_NETHER_BRICK_VERTICAL_SLAB = registerBlock("chiseled_nether_brick_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CHISELED_NETHER_BRICKS)));
@@ -595,14 +553,12 @@ public class ModBlocks {
     public static final Block CALCITE_BRICKS_VERTICAL_SLAB = registerBlock("calcite_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_STAIRS = registerBlock("calcite_bricks_stairs", new StairsBlock(ModBlocks.CALCITE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_WALL = registerBlock("calcite_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_BRICKS_FENCE = registerBlock("calcite_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(CALCITE)));
 
     public static final Block CALCITE_TILES  = registerBlock("calcite_tiles", new Block(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_SLAB = registerBlock("calcite_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_VERTICAL_SLAB = registerBlock("calcite_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_STAIRS = registerBlock("calcite_tiles_stairs", new StairsBlock(ModBlocks.CALCITE_TILES.getDefaultState(),FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_WALL = registerBlock("calcite_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_TILES_FENCE = registerBlock("calcite_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(CALCITE)));
 
     public static final Block CHISELED_CALCITE = registerBlock("chiseled_calcite", new Block(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CHISELED_CALCITE_SLAB = registerBlock("chiseled_calcite_slab", new SlabBlock(FabricBlockSettings.copyOf(CALCITE)));
@@ -623,43 +579,35 @@ public class ModBlocks {
     public static final Block CALCITE_BRICKS_CRACKED_SLAB = registerBlock("cracked_calcite_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_CRACKED_VERTICAL_SLAB = registerBlock("cracked_calcite_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_CRACKED_STAIRS = registerBlock("cracked_calcite_bricks_stairs", new StairsBlock(ModBlocks.CALCITE_BRICKS_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_BRICKS_CRACKED_WALL = registerBlock("cracked_calcite_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_BRICKS_CRACKED_FENCE = registerBlock("cracked_calcite_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(CALCITE)));
 
     public static final Block CALCITE_TILES_CRACKED = registerBlock("cracked_calcite_tiles", new Block(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_CRACKED_SLAB = registerBlock("cracked_calcite_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_CRACKED_VERTICAL_SLAB = registerBlock("cracked_calcite_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_CRACKED_STAIRS = registerBlock("cracked_calcite_tiles_stairs", new StairsBlock(ModBlocks.CALCITE_TILES_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_TILES_CRACKED_WALL = registerBlock("cracked_calcite_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_TILES_CRACKED_FENCE = registerBlock("cracked_calcite_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(CALCITE)));
 
     public static final Block CALCITE_BRICKS_MOSSY = registerBlock("mossy_calcite_bricks", new Block(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_MOSSY_SLAB = registerBlock("mossy_calcite_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_MOSSY_VERTICAL_SLAB = registerBlock("mossy_calcite_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_MOSSY_STAIRS = registerBlock("mossy_calcite_bricks_stairs", new StairsBlock(ModBlocks.CALCITE_BRICKS_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_BRICKS_MOSSY_WALL = registerBlock("mossy_calcite_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_BRICKS_MOSSY_FENCE = registerBlock("mossy_calcite_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(CALCITE)));
 
     public static final Block CALCITE_TILES_MOSSY = registerBlock("mossy_calcite_tiles", new Block(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_MOSSY_SLAB = registerBlock("mossy_calcite_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_MOSSY_VERTICAL_SLAB = registerBlock("mossy_calcite_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_MOSSY_STAIRS = registerBlock("mossy_calcite_tiles_stairs", new StairsBlock(ModBlocks.CALCITE_TILES_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(CALCITE)));
     public static final Block CALCITE_TILES_MOSSY_WALL = registerBlock("mossy_calcite_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(CALCITE)));
-    public static final Block CALCITE_TILES_MOSSY_FENCE = registerBlock("mossy_calcite_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(CALCITE)));
 
     public static final Block TUFF_BRICKS = registerBlock("tuff_bricks", new Block(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_SLAB = registerBlock("tuff_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_VERTICAL_SLAB = registerBlock("tuff_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_STAIRS = registerBlock("tuff_bricks_stairs", new StairsBlock(ModBlocks.TUFF_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_WALL = registerBlock("tuff_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_BRICKS_FENCE = registerBlock("tuff_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(TUFF)));
 
     public static final Block TUFF_TILES  = registerBlock("tuff_tiles", new Block(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_SLAB = registerBlock("tuff_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_VERTICAL_SLAB = registerBlock("tuff_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_STAIRS = registerBlock("tuff_tiles_stairs", new StairsBlock(ModBlocks.TUFF_TILES.getDefaultState(),FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_WALL = registerBlock("tuff_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_TILES_FENCE = registerBlock("tuff_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(TUFF)));
 
     public static final Block CHISELED_TUFF = registerBlock("chiseled_tuff", new Block(FabricBlockSettings.copyOf(TUFF)));
     public static final Block CHISELED_TUFF_SLAB = registerBlock("chiseled_tuff_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
@@ -680,29 +628,23 @@ public class ModBlocks {
     public static final Block TUFF_BRICKS_CRACKED_SLAB = registerBlock("cracked_tuff_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_CRACKED_VERTICAL_SLAB = registerBlock("cracked_tuff_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_CRACKED_STAIRS = registerBlock("cracked_tuff_bricks_stairs", new StairsBlock(ModBlocks.TUFF_BRICKS_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_BRICKS_CRACKED_WALL = registerBlock("cracked_tuff_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_BRICKS_CRACKED_FENCE = registerBlock("cracked_tuff_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(TUFF)));
 
     public static final Block TUFF_TILES_CRACKED = registerBlock("cracked_tuff_tiles", new Block(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_CRACKED_SLAB = registerBlock("cracked_tuff_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_CRACKED_VERTICAL_SLAB = registerBlock("cracked_tuff_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_CRACKED_STAIRS = registerBlock("cracked_tuff_tiles_stairs", new StairsBlock(ModBlocks.TUFF_TILES_CRACKED.getDefaultState(),FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_TILES_CRACKED_WALL = registerBlock("cracked_tuff_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_TILES_CRACKED_FENCE = registerBlock("cracked_tuff_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(TUFF)));
 
     public static final Block TUFF_BRICKS_MOSSY = registerBlock("mossy_tuff_bricks", new Block(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_MOSSY_SLAB = registerBlock("mossy_tuff_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_MOSSY_VERTICAL_SLAB = registerBlock("mossy_tuff_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_MOSSY_STAIRS = registerBlock("mossy_tuff_bricks_stairs", new StairsBlock(ModBlocks.TUFF_BRICKS_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_BRICKS_MOSSY_WALL = registerBlock("mossy_tuff_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_BRICKS_MOSSY_FENCE = registerBlock("mossy_tuff_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(TUFF)));
 
     public static final Block TUFF_TILES_MOSSY = registerBlock("mossy_tuff_tiles", new Block(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_MOSSY_SLAB = registerBlock("mossy_tuff_tiles_slab", new SlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_MOSSY_VERTICAL_SLAB = registerBlock("mossy_tuff_tiles_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_MOSSY_STAIRS = registerBlock("mossy_tuff_tiles_stairs", new StairsBlock(ModBlocks.TUFF_TILES_MOSSY.getDefaultState(),FabricBlockSettings.copyOf(TUFF)));
     public static final Block TUFF_TILES_MOSSY_WALL = registerBlock("mossy_tuff_tiles_wall", new WallBlock(FabricBlockSettings.copyOf(TUFF)));
-    public static final Block TUFF_TILES_MOSSY_FENCE = registerBlock("mossy_tuff_tiles_fence", new FenceBlock(FabricBlockSettings.copyOf(TUFF)));
 
     public static final Block RED_NETHER_BRICKS_FENCE = registerBlock("red_nether_bricks_fence", new FenceBlock(FabricBlockSettings.copyOf(RED_NETHER_BRICKS)));
     public static final Block RED_NETHER_BRICKS_VERTICAL_SLAB = registerBlock("red_nether_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(RED_NETHER_BRICKS)));
@@ -710,7 +652,6 @@ public class ModBlocks {
     public static final Block SMOOTH_BASALT_SLAB = registerBlock("smooth_basalt_slab", new SlabBlock(FabricBlockSettings.copyOf(SMOOTH_BASALT)));
     public static final Block SMOOTH_BASALT_STAIRS = registerBlock("smooth_basalt_stairs", new StairsBlock(SMOOTH_BASALT.getDefaultState(),FabricBlockSettings.copyOf(SMOOTH_BASALT)));
     public static final Block SMOOTH_BASALT_WALL = registerBlock("smooth_basalt_wall", new WallBlock(FabricBlockSettings.copyOf(SMOOTH_BASALT)));
-    public static final Block SMOOTH_BASALT_FENCE = registerBlock("smooth_basalt_fence", new FenceBlock(FabricBlockSettings.copyOf(SMOOTH_BASALT)));
     public static final Block SMOOTH_BASALT_VERTICAL_SLAB = registerBlock("smooth_basalt_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(SMOOTH_BASALT)));
 
     public static final Block BLACKSTONE_FENCE = registerBlock("blackstone_fence", new FenceBlock(FabricBlockSettings.copyOf(BLACKSTONE)));
@@ -719,7 +660,6 @@ public class ModBlocks {
     public static final Block GILDED_BLACKSTONE_SLAB = registerBlock("gilded_blackstone_slab", new SlabBlock(FabricBlockSettings.copyOf(GILDED_BLACKSTONE)));
     public static final Block GILDED_BLACKSTONE_STAIRS = registerBlock("gilded_blackstone_stairs", new StairsBlock(GILDED_BLACKSTONE.getDefaultState(),FabricBlockSettings.copyOf(GILDED_BLACKSTONE)));
     public static final Block GILDED_BLACKSTONE_WALL = registerBlock("gilded_blackstone_wall", new WallBlock(FabricBlockSettings.copyOf(GILDED_BLACKSTONE)));
-    public static final Block GILDED_BLACKSTONE_FENCE = registerBlock("gilded_blackstone_fence", new FenceBlock(FabricBlockSettings.copyOf(GILDED_BLACKSTONE)));
     public static final Block GILDED_BLACKSTONE_VERTICAL_SLAB = registerBlock("gilded_blackstone_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(GILDED_BLACKSTONE)));
 
     public static final Block CHISELED_POLISHED_BLACKSTONE_SLAB = registerBlock("chiseled_polished_blackstone_slab", new SlabBlock(FabricBlockSettings.copyOf(CHISELED_POLISHED_BLACKSTONE)));
@@ -731,7 +671,6 @@ public class ModBlocks {
     public static final Block POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB = registerBlock("polished_blackstone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(POLISHED_BLACKSTONE_BRICKS)));
 
     public static final Block CRACKED_POLISHED_BLACKSTONE_BRICKS_STAIRS = registerBlock("cracked_polished_blackstone_bricks_stairs", new StairsBlock(CRACKED_POLISHED_BLACKSTONE_BRICKS.getDefaultState(),FabricBlockSettings.copyOf(POLISHED_BLACKSTONE_BRICKS)));
-    public static final Block CRACKED_POLISHED_BLACKSTONE_BRICKS_WALL = registerBlock("cracked_polished_blackstone_bricks_wall", new WallBlock(FabricBlockSettings.copyOf(POLISHED_BLACKSTONE_BRICKS)));
     public static final Block CRACKED_POLISHED_BLACKSTONE_BRICKS_SLAB = registerBlock("cracked_polished_blackstone_bricks_slab", new SlabBlock(FabricBlockSettings.copyOf(POLISHED_BLACKSTONE_BRICKS)));
     public static final Block CRACKED_POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB = registerBlock("cracked_polished_blackstone_bricks_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(POLISHED_BLACKSTONE_BRICKS)));
 
@@ -753,6 +692,7 @@ public class ModBlocks {
     public static final Block AMETHYST_SLAB = registerBlock("amethyst_block_slab", new SlabBlock(FabricBlockSettings.copyOf(AMETHYST_BLOCK)));
     public static final Block AMETHYST_STAIRS = registerBlock("amethyst_stairs", new StairsBlock(AMETHYST_BLOCK.getDefaultState(),FabricBlockSettings.copyOf(AMETHYST_BLOCK)));
     public static final Block AMETHYST_WALL = registerBlock("amethyst_wall", new WallBlock(FabricBlockSettings.copyOf(AMETHYST_BLOCK)));
+    public static final Block AMETHYST_FENCE = registerBlock("amethyst_fence", new FenceBlock(FabricBlockSettings.copyOf(AMETHYST_BLOCK)));
     public static final Block AMETHYST_VERTICAL_SLAB = registerBlock("amethyst_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(AMETHYST_BLOCK)));
 
     public static final Block TERRACOTTA_SLAB = registerBlock("terracotta_block_slab", new SlabBlock(FabricBlockSettings.copyOf(TERRACOTTA)));
@@ -1062,6 +1002,11 @@ public class ModBlocks {
 
     public static final Block BIG_KELP = registerBlock("big_kelp", new Block(FabricBlockSettings.copyOf(DRIED_KELP_BLOCK).sounds(BlockSoundGroup.GRASS)));
 
+    public static final Block BEDROCK_STAIR = registerBlock("bedrock_stair", new StairsBlock(Blocks.BEDROCK.getDefaultState(), FabricBlockSettings.copyOf(BEDROCK).sounds(BlockSoundGroup.STONE)));
+    public static final Block BEDROCK_SLAB = registerBlock("bedrock_slab", new SlabBlock(FabricBlockSettings.copyOf(BEDROCK).sounds(BlockSoundGroup.STONE)));
+    public static final Block BEDROCK_WALL = registerBlock("bedrock_fence", new WallBlock(FabricBlockSettings.copyOf(BEDROCK).sounds(BlockSoundGroup.STONE)));
+    public static final Block BEDROCK_FENCE = registerBlock("bedrock_wall", new FenceBlock(FabricBlockSettings.copyOf(BEDROCK).sounds(BlockSoundGroup.STONE)));
+    public static final Block BEDROCK_V_SLAB = registerBlock("bedrock_vertical_slab", new VerticalSlabBlock(FabricBlockSettings.copyOf(BEDROCK).sounds(BlockSoundGroup.STONE)));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);

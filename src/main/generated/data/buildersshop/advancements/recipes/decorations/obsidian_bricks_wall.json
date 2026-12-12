@@ -1,12 +1,12 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_obsidian_bricks": {
+    "has_obsidian_bricks_wall": {
       "conditions": {
         "items": [
           {
             "items": [
-              "buildersshop:obsidian_bricks"
+              "buildersshop:obsidian_bricks_wall"
             ]
           }
         ]
@@ -22,7 +22,7 @@
   },
   "requirements": [
     [
-      "has_obsidian_bricks",
+      "has_obsidian_bricks_wall",
       "has_the_recipe"
     ]
   ],

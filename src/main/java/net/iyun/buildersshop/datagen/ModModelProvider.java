@@ -285,7 +285,15 @@ public class ModModelProvider extends FabricModelProvider {
         BlockStateModelGenerator.BlockTexturePool smoothspr = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.SMOOTH_SPRUCE);
         BlockStateModelGenerator.BlockTexturePool smoothwar = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.SMOOTH_WARPED);
 
+        BlockStateModelGenerator.BlockTexturePool bedrocking = blockStateModelGenerator.registerCubeAllModelTexturePool(Blocks.BEDROCK);
+
         BlockStateModelGenerator.BlockTexturePool kelping = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.BIG_KELP);
+
+        bedrocking.stairs(ModBlocks.BEDROCK_STAIR);
+        bedrocking.slab(ModBlocks.BEDROCK_SLAB);
+        bedrocking.wall(ModBlocks.BEDROCK_WALL);
+        bedrocking.fence(ModBlocks.BEDROCK_FENCE);
+        renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.BEDROCK, ModBlocks.BEDROCK_V_SLAB);
 
 
         smoothwar.stairs(ModBlocks.SMOOTH_WARPED_STAIR);
@@ -576,6 +584,7 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.TERRACOTTA, ModBlocks.TERRACOTTA_VERTICAL_SLAB);
 
         amethystpool.wall(ModBlocks.AMETHYST_WALL);
+        amethystpool.fence(ModBlocks.AMETHYST_FENCE);
         amethystpool.slab(ModBlocks.AMETHYST_SLAB);
         amethystpool.stairs(ModBlocks.AMETHYST_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.AMETHYST_BLOCK, ModBlocks.AMETHYST_VERTICAL_SLAB);
@@ -597,7 +606,6 @@ public class ModModelProvider extends FabricModelProvider {
 
         polishblackbrickcrackpool.slab(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_SLAB);
         polishblackbrickcrackpool.stairs(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_STAIRS);
-        polishblackbrickcrackpool.wall(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.CRACKED_POLISHED_BLACKSTONE_BRICKS, ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB);
 
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.POLISHED_BLACKSTONE_BRICKS, ModBlocks.POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB);
@@ -612,13 +620,11 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.CHISELED_POLISHED_BLACKSTONE, ModBlocks.CHISELED_POLISHED_BLACKSTONE_VERTICAL_SLAB);
 
         gildblackstonepool.wall(ModBlocks.GILDED_BLACKSTONE_WALL);
-        gildblackstonepool.fence(ModBlocks.GILDED_BLACKSTONE_FENCE);
         gildblackstonepool.stairs(ModBlocks.GILDED_BLACKSTONE_STAIRS);
         gildblackstonepool.slab(ModBlocks.GILDED_BLACKSTONE_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.GILDED_BLACKSTONE, ModBlocks.GILDED_BLACKSTONE_VERTICAL_SLAB);
 
         smoothbasaltpool.wall(ModBlocks.SMOOTH_BASALT_WALL);
-        smoothbasaltpool.fence(ModBlocks.SMOOTH_BASALT_FENCE);
         smoothbasaltpool.stairs(ModBlocks.SMOOTH_BASALT_STAIRS);
         smoothbasaltpool.slab(ModBlocks.SMOOTH_BASALT_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.SMOOTH_BASALT, ModBlocks.SMOOTH_BASALT_VERTICAL_SLAB);
@@ -639,37 +645,29 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CHISELED_TUFF_CRACKED, ModBlocks.CHISELED_TUFF_CRACKED_VERTICAL_SLAB);
 
         tufftilespool.wall(ModBlocks.TUFF_TILES_WALL);
-        tufftilespool.fence(ModBlocks.TUFF_TILES_FENCE);
         tufftilespool.stairs(ModBlocks.TUFF_TILES_STAIRS);
         tufftilespool.slab(ModBlocks.TUFF_TILES_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.TUFF_TILES, ModBlocks.TUFF_TILES_VERTICAL_SLAB);
 
-        tufftilescrackedpool.wall(ModBlocks.TUFF_TILES_CRACKED_WALL);
-        tufftilescrackedpool.fence(ModBlocks.TUFF_TILES_CRACKED_FENCE);
         tufftilescrackedpool.stairs(ModBlocks.TUFF_TILES_CRACKED_STAIRS);
         tufftilescrackedpool.slab(ModBlocks.TUFF_TILES_CRACKED_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.TUFF_TILES_CRACKED, ModBlocks.TUFF_TILES_CRACKED_VERTICAL_SLAB);
 
         tuffbrickmossydpool.wall(ModBlocks.TUFF_BRICKS_MOSSY_WALL);
-        tuffbrickmossydpool.fence(ModBlocks.TUFF_BRICKS_MOSSY_FENCE);
         tuffbrickmossydpool.stairs(ModBlocks.TUFF_BRICKS_MOSSY_STAIRS);
         tuffbrickmossydpool.slab(ModBlocks.TUFF_BRICKS_MOSSY_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.TUFF_BRICKS_MOSSY, ModBlocks.TUFF_BRICKS_MOSSY_VERTICAL_SLAB);
 
         tufftilesmossyspool.wall(ModBlocks.TUFF_TILES_MOSSY_WALL);
-        tufftilesmossyspool.fence(ModBlocks.TUFF_TILES_MOSSY_FENCE);
         tufftilesmossyspool.stairs(ModBlocks.TUFF_TILES_MOSSY_STAIRS);
         tufftilesmossyspool.slab(ModBlocks.TUFF_TILES_MOSSY_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.TUFF_TILES_MOSSY, ModBlocks.TUFF_TILES_MOSSY_VERTICAL_SLAB);
 
-        tuffbrickcracspool.wall(ModBlocks.TUFF_BRICKS_CRACKED_WALL);
-        tuffbrickcracspool.fence(ModBlocks.TUFF_BRICKS_CRACKED_FENCE);
         tuffbrickcracspool.stairs(ModBlocks.TUFF_BRICKS_CRACKED_STAIRS);
         tuffbrickcracspool.slab(ModBlocks.TUFF_BRICKS_CRACKED_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.TUFF_BRICKS_CRACKED, ModBlocks.TUFF_BRICKS_CRACKED_VERTICAL_SLAB);
 
         tuffbrickspool.wall(ModBlocks.TUFF_BRICKS_WALL);
-        tuffbrickspool.fence(ModBlocks.TUFF_BRICKS_FENCE);
         tuffbrickspool.stairs(ModBlocks.TUFF_BRICKS_STAIRS);
         tuffbrickspool.slab(ModBlocks.TUFF_BRICKS_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.TUFF_BRICKS, ModBlocks.TUFF_BRICKS_VERTICAL_SLAB);
@@ -691,43 +689,33 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.CHISELED_NETHER_BRICKS, ModBlocks.CHISELED_NETHER_BRICK_VERTICAL_SLAB);
 
         calcitetilespool.wall(ModBlocks.CALCITE_TILES_WALL);
-        calcitetilespool.fence(ModBlocks.CALCITE_TILES_FENCE);
         calcitetilespool.stairs(ModBlocks.CALCITE_TILES_STAIRS);
         calcitetilespool.slab(ModBlocks.CALCITE_TILES_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CALCITE_TILES, ModBlocks.CALCITE_TILES_VERTICAL_SLAB);
 
-        calcitetilescrackedpool.wall(ModBlocks.CALCITE_TILES_CRACKED_WALL);
-        calcitetilescrackedpool.fence(ModBlocks.CALCITE_TILES_CRACKED_FENCE);
         calcitetilescrackedpool.stairs(ModBlocks.CALCITE_TILES_CRACKED_STAIRS);
         calcitetilescrackedpool.slab(ModBlocks.CALCITE_TILES_CRACKED_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CALCITE_TILES_CRACKED, ModBlocks.CALCITE_TILES_CRACKED_VERTICAL_SLAB);
 
         calcitebrickmossydpool.wall(ModBlocks.CALCITE_BRICKS_MOSSY_WALL);
-        calcitebrickmossydpool.fence(ModBlocks.CALCITE_BRICKS_MOSSY_FENCE);
         calcitebrickmossydpool.stairs(ModBlocks.CALCITE_BRICKS_MOSSY_STAIRS);
         calcitebrickmossydpool.slab(ModBlocks.CALCITE_BRICKS_MOSSY_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CALCITE_BRICKS_MOSSY, ModBlocks.CALCITE_BRICKS_MOSSY_VERTICAL_SLAB);
 
         calcitetilesmossyspool.wall(ModBlocks.CALCITE_TILES_MOSSY_WALL);
-        calcitetilesmossyspool.fence(ModBlocks.CALCITE_TILES_MOSSY_FENCE);
         calcitetilesmossyspool.stairs(ModBlocks.CALCITE_TILES_MOSSY_STAIRS);
         calcitetilesmossyspool.slab(ModBlocks.CALCITE_TILES_MOSSY_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CALCITE_TILES_MOSSY, ModBlocks.CALCITE_TILES_MOSSY_VERTICAL_SLAB);
 
-        calcitebrickcracspool.wall(ModBlocks.CALCITE_BRICKS_CRACKED_WALL);
-        calcitebrickcracspool.fence(ModBlocks.CALCITE_BRICKS_CRACKED_FENCE);
         calcitebrickcracspool.stairs(ModBlocks.CALCITE_BRICKS_CRACKED_STAIRS);
         calcitebrickcracspool.slab(ModBlocks.CALCITE_BRICKS_CRACKED_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CALCITE_BRICKS_CRACKED, ModBlocks.CALCITE_BRICKS_CRACKED_VERTICAL_SLAB);
 
         calcitebrickspool.wall(ModBlocks.CALCITE_BRICKS_WALL);
-        calcitebrickspool.fence(ModBlocks.CALCITE_BRICKS_FENCE);
         calcitebrickspool.stairs(ModBlocks.CALCITE_BRICKS_STAIRS);
         calcitebrickspool.slab(ModBlocks.CALCITE_BRICKS_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.CALCITE_BRICKS, ModBlocks.CALCITE_BRICKS_VERTICAL_SLAB);
 
-        cracknetherpool.wall(ModBlocks.CRACKED_NETHER_BRICK_WALL);
-        cracknetherpool.fence(ModBlocks.CRACKED_NETHER_BRICK_FENCE);
         cracknetherpool.stairs(ModBlocks.CRACKED_NETHER_BRICK_STAIRS);
         cracknetherpool.slab(ModBlocks.CRACKED_NETHER_BRICK_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.CRACKED_NETHER_BRICKS, ModBlocks.CRACKED_NETHER_BRICK_VERTICAL_SLAB);
@@ -758,8 +746,6 @@ public class ModModelProvider extends FabricModelProvider {
         ssandpool.fence(ModBlocks.SMOOTH_SANDSTONE_FENCE);
 
         sealantpool.slab(ModBlocks.SEA_LANTERN_SLAB);
-        sealantpool.fence(ModBlocks.SEA_LANTERN_FENCE);
-        sealantpool.wall(ModBlocks.SEA_LANTERN_WALL);
         sealantpool.stairs(ModBlocks.SEA_LANTERN_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,Blocks.SEA_LANTERN, ModBlocks.SEA_LANTERN_VERTICAL_SLAB);
 
@@ -821,19 +807,15 @@ public class ModModelProvider extends FabricModelProvider {
 
         smoothtilesm.slab(ModBlocks.SMOOTH_STONE_TILES_MOSSY_SLAB);
         smoothtilesm.stairs(ModBlocks.SMOOTH_STONE_TILES_MOSSY_STAIRS);
-        smoothtilesm.fence(ModBlocks.SMOOTH_STONE_TILES_MOSSY_FENCE);
         smoothtilesm.wall(ModBlocks.SMOOTH_STONE_TILES_MOSSY_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_STONE_TILES_MOSSY, ModBlocks.SMOOTH_STONE_TILES_MOSSY_VERTICAL_SLAB);
 
         smoothtilesc.slab(ModBlocks.SMOOTH_STONE_TILES_CRACKED_SLAB);
         smoothtilesc.stairs(ModBlocks.SMOOTH_STONE_TILES_CRACKED_STAIRS);
-        smoothtilesc.fence(ModBlocks.SMOOTH_STONE_TILES_CRACKED_FENCE);
-        smoothtilesc.wall(ModBlocks.SMOOTH_STONE_TILES_CRACKED_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_STONE_TILES_CRACKED, ModBlocks.SMOOTH_STONE_TILES_CRACKED_VERTICAL_SLAB);
 
         smoothtiles.slab(ModBlocks.SMOOTH_STONE_TILES_SLAB);
         smoothtiles.stairs(ModBlocks.SMOOTH_STONE_TILES_STAIRS);
-        smoothtiles.fence(ModBlocks.SMOOTH_STONE_TILES_FENCE);
         smoothtiles.wall(ModBlocks.SMOOTH_STONE_TILES_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_STONE_TILES, ModBlocks.SMOOTH_STONE_TILES_VERTICAL_SLAB);
 
@@ -851,19 +833,15 @@ public class ModModelProvider extends FabricModelProvider {
 
         smoothbrickm.slab(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_SLAB);
         smoothbrickm.stairs(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_STAIRS);
-        smoothbrickm.fence(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_FENCE);
         smoothbrickm.wall(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_STONE_BRICKS_MOSSY, ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_VERTICAL_SLAB);
 
         smoothbrickc.slab(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_SLAB);
         smoothbrickc.stairs(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_STAIRS);
-        smoothbrickc.fence(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_FENCE);
-        smoothbrickc.wall(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_STONE_BRICKS_CRACKED, ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_VERTICAL_SLAB);
 
         smoothbrick.slab(ModBlocks.SMOOTH_STONE_BRICKS_SLAB);
         smoothbrick.stairs(ModBlocks.SMOOTH_STONE_BRICKS_STAIRS);
-        smoothbrick.fence(ModBlocks.SMOOTH_STONE_BRICKS_FENCE);
         smoothbrick.wall(ModBlocks.SMOOTH_STONE_BRICKS_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.SMOOTH_STONE_BRICKS, ModBlocks.SMOOTH_STONE_BRICKS_VERTICAL_SLAB);
 
@@ -874,19 +852,15 @@ public class ModModelProvider extends FabricModelProvider {
         obistilesmossy.slab(ModBlocks.TILES_MOSSY_OBSIDIAN_SLAB);
         obistilesmossy.stairs(ModBlocks.TILES_MOSSY_OBSIDIAN_STAIRS);
         obistilesmossy.wall(ModBlocks.TILES_MOSSY_OBSIDIAN_WALL);
-        obistilesmossy.fence(ModBlocks.TILES_MOSSY_OBSIDIAN_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_MOSSY_OBSIDIAN, ModBlocks.TILES_MOSSY_OBSIDIAN_VERTICAL_SLAB);
 
         obistilescracked.slab(ModBlocks.TILES_CRACKED_OBSIDIAN_SLAB);
         obistilescracked.stairs(ModBlocks.TILES_CRACKED_OBSIDIAN_STAIRS);
-        obistilescracked.wall(ModBlocks.TILES_CRACKED_OBSIDIAN_WALL);
-        obistilescracked.fence(ModBlocks.TILES_CRACKED_OBSIDIAN_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_CRACKED_OBSIDIAN, ModBlocks.TILES_CRACKED_OBSIDIAN_VERTICAL_SLAB);
 
         obistiles.slab(ModBlocks.TILES_OBSIDIAN_SLAB);
         obistiles.stairs(ModBlocks.TILES_OBSIDIAN_STAIRS);
         obistiles.wall(ModBlocks.TILES_OBSIDIAN_WALL);
-        obistiles.fence(ModBlocks.TILES_OBSIDIAN_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_OBSIDIAN, ModBlocks.TILES_OBSIDIAN_VERTICAL_SLAB);
 
         obischiselmossy.slab(ModBlocks.CHISELED_OBSIDIAN_MOSSY_SLAB);
@@ -908,7 +882,6 @@ public class ModModelProvider extends FabricModelProvider {
 
         grantilescracked.slab(ModBlocks.TILES_CRACKED_GRANITE_SLAB);
         grantilescracked.stairs(ModBlocks.TILES_CRACKED_GRANITE_STAIRS);
-        grantilescracked.wall(ModBlocks.TILES_CRACKED_GRANITE_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_CRACKED_GRANITE, ModBlocks.TILES_CRACKED_GRANITE_VERTICAL_SLAB);
 
         grantiles.slab(ModBlocks.TILES_GRANITE_SLAB);
@@ -936,7 +909,6 @@ public class ModModelProvider extends FabricModelProvider {
 
         diotilescracked.slab(ModBlocks.TILES_CRACKED_DIORITE_SLAB);
         diotilescracked.stairs(ModBlocks.TILES_CRACKED_DIORITE_STAIRS);
-        diotilescracked.wall(ModBlocks.TILES_CRACKED_DIORITE_WALL);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_CRACKED_DIORITE, ModBlocks.TILES_CRACKED_DIORITE_VERTICAL_SLAB);
 
         diotiles.slab(ModBlocks.TILES_DIORITE_SLAB);
@@ -961,13 +933,12 @@ public class ModModelProvider extends FabricModelProvider {
         tilesmossyand.stairs(ModBlocks.TILES_MOSSY_ANDESITE_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_MOSSY_ANDESITE, ModBlocks.TILES_MOSSY_ANDESITE_VERTICAL_SLAB);
 
-        tilescrackand.wall(ModBlocks.TILES_CRACKED_ANDESITE_WALL);
         tilescrackand.slab(ModBlocks.TILES_CRACKED_ANDESITE_SLAB);
         tilescrackand.stairs(ModBlocks.TILES_CRACKED_ANDESITE_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_CRACKED_ANDESITE, ModBlocks.TILES_CRACKED_ANDESITE_VERTICAL_SLAB);
 
-        tilesand.wall(ModBlocks.TILES_ANDESITE_WALL);
         tilesand.slab(ModBlocks.TILES_ANDESITE_SLAB);
+        tilesand.wall(ModBlocks.TILES_ANDESITE_WALL);
         tilesand.stairs(ModBlocks.TILES_ANDESITE_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.TILES_ANDESITE, ModBlocks.TILES_ANDESITE_VERTICAL_SLAB);
 
@@ -983,81 +954,62 @@ public class ModModelProvider extends FabricModelProvider {
         chiselcrackedand.stairs(ModBlocks.CHISELED_CRACKED_ANDESITE_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.CHISELED_CRACKED_ANDESITE, ModBlocks.CHISELED_CRACKED_ANDESITE_VERTICAL_SLAB);
 
-        brickspool.fence(ModBlocks.BRICKS_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.BRICKS, ModBlocks.BRICKS_VERTICAL_SLAB);
 
         crackeddeepslatetilespool.slab(ModBlocks.CRACKED_DEEPSLATE_TILES_SLAB);
-        crackeddeepslatetilespool.wall(ModBlocks.CRACKED_DEEPSLATE_TILES_WALL);
-        crackeddeepslatetilespool.fence(ModBlocks.CRACKED_DEEPSLATE_TILES_FENCE);
         crackeddeepslatetilespool.stairs(ModBlocks.CRACKED_DEEPSLATE_TILES_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.CRACKED_DEEPSLATE_TILES, ModBlocks.CRACKED_DEEPSLATE_TILES_VERTICAL_SLAB);
 
         deepslatetilespool.slab(ModBlocks.DEEPSLATE_TILES_SLAB);
         deepslatetilespool.wall(ModBlocks.DEEPSLATE_TILES_WALL);
-        deepslatetilespool.fence(ModBlocks.DEEPSLATE_TILES_FENCE);
         deepslatetilespool.stairs(ModBlocks.DEEPSLATE_TILES_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.DEEPSLATE_TILES, ModBlocks.DEEPSLATE_TILES_VERTICAL_SLAB);
 
         crackeddeepslatebrickspool.slab(ModBlocks.CRACKED_DEEPSLATE_BRICKS_SLAB);
-        crackeddeepslatebrickspool.wall(ModBlocks.CRACKED_DEEPSLATE_BRICKS_WALL);
-        crackeddeepslatebrickspool.fence(ModBlocks.CRACKED_DEEPSLATE_BRICKS_FENCE);
         crackeddeepslatebrickspool.stairs(ModBlocks.CRACKED_DEEPSLATE_BRICKS_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.CRACKED_DEEPSLATE_BRICKS, ModBlocks.CRACKED_DEEPSLATE_BRICKS_VERTICAL_SLAB);
 
-        deepslatebrickspool.fence(ModBlocks.DEEPSLATE_BRICKS_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.DEEPSLATE_BRICKS, ModBlocks.DEEPSLATE_BRICKS_VERTICAL_SLAB);
 
-        polisheddeepslatepool.fence(ModBlocks.POLISHED_DEEPSLATE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.POLISHED_DEEPSLATE, ModBlocks.POLISHED_DEEPSLATE_VERTICAL_SLAB);
 
         chisleddeepslatepool.slab(ModBlocks.CHISELED_DEEPSLATE_SLAB);
         chisleddeepslatepool.stairs(ModBlocks.CHISELED_DEEPSLATE_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.CHISELED_DEEPSLATE, ModBlocks.CHISELED_DEEPSLATE_VERTICAL_SLAB);
 
-        cobbleddeepslatepool.fence(ModBlocks.COBBLED_DEEPSLATE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.COBBLED_DEEPSLATE, ModBlocks.COBBLED_DEEPSLATE_VERTICAL_SLAB);
 
-        andeistepool.fence(ModBlocks.ANDESITE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.ANDESITE, ModBlocks.ANDESITE_VERTICAL_SLAB);
 
-        granitepool.fence(ModBlocks.GRANITE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.GRANITE, ModBlocks.GRANITE_VERTICAL_SLAB);
 
-        dioritepool.fence(ModBlocks.DIORITE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.DIORITE, ModBlocks.DIORITE_VERTICAL_SLAB);
 
-        mossybricksepool.fence(ModBlocks.MOSSY_STONE_BRICKS_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.MOSSY_STONE_BRICKS, ModBlocks.MOSSY_STONE_BRICKS_VERTICAL_SLAB);
 
         chisledstoneepool.slab(ModBlocks.CHISELED_STONE_BRICKS_SLAB);
         chisledstoneepool.stairs(ModBlocks.CHISELED_STONE_BRICKS_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.CHISELED_STONE_BRICKS, ModBlocks.CHISELED_STONE_BRICKS_VERTICAL_SLAB);
 
-        crackedstoneepool.fence(ModBlocks.CRACKED_STONE_BRICKS_FENCE);
-        crackedstoneepool.wall(ModBlocks.CRACKED_STONE_BRICKS_WALL);
         crackedstoneepool.stairs(ModBlocks.CRACKED_STONE_BRICKS_STAIRS);
         crackedstoneepool.slab(ModBlocks.CRACKED_STONE_BRICKS_SLAB);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.CRACKED_STONE_BRICKS, ModBlocks.CRACKED_STONE_BRICKS_VERTICAL_SLAB);
 
-        mossycobblepool.fence(ModBlocks.MOSSY_COBBLESTONE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.MOSSY_COBBLESTONE, ModBlocks.MOSSY_COBBLESTONE_VERTICAL_SLAB);
 
-        stonebrickpool.fence(ModBlocks.STONE_BRICKS_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.STONE_BRICKS, ModBlocks.STONE_BRICKS_VERTICAL_SLAB);
 
         smoothstonepool.wall(ModBlocks.SMOOTH_STONE_WALL);
-        smoothstonepool.fence(ModBlocks.SMOOTH_STONE_FENCE);
         smoothstonepool.stairs(ModBlocks.SMOOTH_STONE_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.SMOOTH_STONE, ModBlocks.SMOOTH_STONE_VERTICAL_SLAB);
 
-        cobblestonepool.fence(ModBlocks.COBBLESTONE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.COBBLESTONE, ModBlocks.COBBLESTONE_VERTICAL_SLAB);
 
         stonepool.wall(ModBlocks.STONE_WALL);
-        stonepool.fence(ModBlocks.STONE_FENCE);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.STONE, ModBlocks.STONE_VERTICAL_SLAB);
 
         obsibrick.slab(ModBlocks.OBSIDIAN_BRICKS_SLAB);
+        obsibrick.wall(ModBlocks.OBSIDIAN_BRICKS_WALL);
         obsibrick.stairs(ModBlocks.OBSIDIAN_BRICKS_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.OBSIDIAN_BRICKS, ModBlocks.OBSIDIAN_BRICKS_VERTICAL_SLAB);
 
@@ -1074,6 +1026,7 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.OBSIDIAN_BRICKS_MOSSY, ModBlocks.OBSIDIAN_BRICKS_MOSSY_VERTICAL_SLAB);
 
         diobrick.slab(ModBlocks.DIORITE_BRICKS_SLAB);
+        diobrick.wall(ModBlocks.DIORITE_BRICKS_WALL);
         diobrick.stairs(ModBlocks.DIORITE_BRICKS_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.DIORITE_BRICKS, ModBlocks.DIORITE_BRICKS_VERTICAL_SLAB);
 
@@ -1082,14 +1035,17 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.DIORITE_BRICKS_CRACKED, ModBlocks.DIORITE_BRICKS_CRACKED_VERTICAL_SLAB);
 
         diobrickm.slab(ModBlocks.DIORITE_BRICKS_MOSSY_SLAB);
+        diobrickm.wall(ModBlocks.DIORITE_BRICKS_MOSSY_WALL);
         diobrickm.stairs(ModBlocks.DIORITE_BRICKS_MOSSY_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.DIORITE_BRICKS_MOSSY, ModBlocks.DIORITE_BRICKS_MOSSY_VERTICAL_SLAB);
 
         andbrick.slab(ModBlocks.ANDESITE_BRICKS_SLAB);
+        andbrick.wall(ModBlocks.ANDESITE_BRICKS_WALL);
         andbrick.stairs(ModBlocks.ANDESITE_BRICKS_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.ANDESITE_BRICKS, ModBlocks.ANDESITE_BRICKS_VERTICAL_SLAB);
 
         andbrickm.slab(ModBlocks.ANDESITE_BRICKS_MOSSY_SLAB);
+        andbrickm.wall(ModBlocks.ANDESITE_BRICKS_MOSSY_WALL);
         andbrickm.stairs(ModBlocks.ANDESITE_BRICKS_MOSSY_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.ANDESITE_BRICKS_MOSSY, ModBlocks.ANDESITE_BRICKS_MOSSY_VERTICAL_SLAB);
 
@@ -1123,10 +1079,12 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.GRANITE_BRICKS_CRACKED, ModBlocks.GRANITE_BRICKS_CRACKED_VERTICAL_SLAB);
 
         granbrickm.slab(ModBlocks.GRANITE_BRICKS_MOSSY_SLAB);
+        granbrickm.wall(ModBlocks.GRANITE_BRICKS_MOSSY_WALL);
         granbrickm.stairs(ModBlocks.GRANITE_BRICKS_MOSSY_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator,ModBlocks.GRANITE_BRICKS_MOSSY, ModBlocks.GRANITE_BRICKS_MOSSY_VERTICAL_SLAB);
 
         granbrick.slab(ModBlocks.GRANITE_BRICKS_SLAB);
+        granbrick.wall(ModBlocks.GRANITE_BRICKS_WALL);
         granbrick.stairs(ModBlocks.GRANITE_BRICKS_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, ModBlocks.GRANITE_BRICKS, ModBlocks.GRANITE_BRICKS_VERTICAL_SLAB);
 
@@ -1138,6 +1096,7 @@ public class ModModelProvider extends FabricModelProvider {
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.MUD, ModBlocks.MUD_VERTICAL_SLAB);
 
         clayPool.slab(ModBlocks.CLAY_SLAB);
+        clayPool.stairs(ModBlocks.CLAY_STAIRS);
         renderVerticalSlabBlockModel(blockStateModelGenerator, Blocks.CLAY, ModBlocks.CLAY_VERTICAL_SLAB);
 
         pmudPool.slab(ModBlocks.PMUD_SLAB);

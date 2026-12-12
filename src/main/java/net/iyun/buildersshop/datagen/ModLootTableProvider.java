@@ -122,27 +122,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.SMOOTH_STONE_WALL);
         addDrop(ModBlocks.STONE_WALL);
-        addDrop(ModBlocks.CRACKED_STONE_BRICKS_WALL);
-        addDrop(ModBlocks.CRACKED_DEEPSLATE_BRICKS_WALL);
-        addDrop(ModBlocks.CRACKED_DEEPSLATE_TILES_WALL);
         addDrop(ModBlocks.DEEPSLATE_TILES_WALL);
-        addDrop(ModBlocks.COBBLESTONE_FENCE);
-        addDrop(ModBlocks.MOSSY_COBBLESTONE_FENCE);
-        addDrop(ModBlocks.SMOOTH_STONE_FENCE);
-        addDrop(ModBlocks.STONE_BRICKS_FENCE);
-        addDrop(ModBlocks.STONE_FENCE);
-        addDrop(ModBlocks.CRACKED_STONE_BRICKS_FENCE);
-        addDrop(ModBlocks.MOSSY_STONE_BRICKS_FENCE );
-        addDrop(ModBlocks.GRANITE_FENCE);
-        addDrop(ModBlocks.DIORITE_FENCE);
-        addDrop(ModBlocks.ANDESITE_FENCE);
-        addDrop(ModBlocks.COBBLED_DEEPSLATE_FENCE);
-        addDrop(ModBlocks.POLISHED_DEEPSLATE_FENCE);
-        addDrop(ModBlocks.DEEPSLATE_BRICKS_FENCE);
-        addDrop(ModBlocks.CRACKED_DEEPSLATE_BRICKS_FENCE);
-        addDrop(ModBlocks.CRACKED_DEEPSLATE_TILES_FENCE);
-        addDrop(ModBlocks.DEEPSLATE_TILES_FENCE);
-        addDrop(ModBlocks.BRICKS_FENCE);
 
         addDrop(ModBlocks.DIRT_STAIRS );
         addDrop(ModBlocks.RDIRT_STAIRS );
@@ -267,19 +247,15 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_BRICKS_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_STAIRS);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_WALL);
-        addDrop(ModBlocks.SMOOTH_STONE_BRICKS_FENCE);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_VERTICAL_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_BRICKS_VERTICAL_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_STAIRS);
-        addDrop(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_FENCE);
-        addDrop(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_WALL);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_VERTICAL_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_BRICKS_CRACKED_VERTICAL_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_STAIRS);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_WALL);
-        addDrop(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_FENCE);
         addDrop(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_BRICKS_MOSSY_VERTICAL_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_CHISELED);
         addDrop(ModBlocks.SMOOTH_STONE_CHISELED_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_CHISELED_SLAB));
@@ -297,19 +273,15 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.SMOOTH_STONE_TILES_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_TILES_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_TILES_STAIRS);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_WALL);
-        addDrop(ModBlocks.SMOOTH_STONE_TILES_FENCE);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_VERTICAL_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_TILES_VERTICAL_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_TILES_CRACKED);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_CRACKED_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_TILES_CRACKED_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_TILES_CRACKED_STAIRS);
-        addDrop(ModBlocks.SMOOTH_STONE_TILES_CRACKED_WALL);
-        addDrop(ModBlocks.SMOOTH_STONE_TILES_CRACKED_FENCE);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_CRACKED_VERTICAL_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_TILES_CRACKED_VERTICAL_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_TILES_MOSSY);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_MOSSY_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_TILES_MOSSY_SLAB));
         addDrop(ModBlocks.SMOOTH_STONE_TILES_MOSSY_STAIRS);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_MOSSY_WALL);
-        addDrop(ModBlocks.SMOOTH_STONE_TILES_MOSSY_FENCE);
         addDrop(ModBlocks.SMOOTH_STONE_TILES_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.SMOOTH_STONE_TILES_MOSSY_VERTICAL_SLAB));
 
         addDrop(ModBlocks.CHISELED_OBSIDIAN);
@@ -328,19 +300,15 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.TILES_OBSIDIAN_SLAB,slabDrops(ModBlocks.TILES_OBSIDIAN_SLAB));
         addDrop(ModBlocks.TILES_OBSIDIAN_STAIRS);
         addDrop(ModBlocks.TILES_OBSIDIAN_WALL);
-        addDrop(ModBlocks.TILES_OBSIDIAN_FENCE);
         addDrop(ModBlocks.TILES_OBSIDIAN_VERTICAL_SLAB,slabDrops(ModBlocks.TILES_OBSIDIAN_VERTICAL_SLAB));
         addDrop(ModBlocks.TILES_CRACKED_OBSIDIAN);
         addDrop(ModBlocks.TILES_CRACKED_OBSIDIAN_SLAB,slabDrops(ModBlocks.TILES_CRACKED_OBSIDIAN_SLAB));
         addDrop(ModBlocks.TILES_CRACKED_OBSIDIAN_STAIRS);
-        addDrop(ModBlocks.TILES_CRACKED_OBSIDIAN_WALL);
-        addDrop(ModBlocks.TILES_CRACKED_OBSIDIAN_FENCE);
         addDrop(ModBlocks.TILES_CRACKED_OBSIDIAN_VERTICAL_SLAB,slabDrops(ModBlocks.TILES_CRACKED_OBSIDIAN_VERTICAL_SLAB));
         addDrop(ModBlocks.TILES_MOSSY_OBSIDIAN);
         addDrop(ModBlocks.TILES_MOSSY_OBSIDIAN_SLAB,slabDrops(ModBlocks.TILES_MOSSY_OBSIDIAN_SLAB));
         addDrop(ModBlocks.TILES_MOSSY_OBSIDIAN_STAIRS);
         addDrop(ModBlocks.TILES_MOSSY_OBSIDIAN_WALL);
-        addDrop(ModBlocks.TILES_MOSSY_OBSIDIAN_FENCE);
         addDrop(ModBlocks.TILES_MOSSY_OBSIDIAN_VERTICAL_SLAB,slabDrops(ModBlocks.TILES_MOSSY_OBSIDIAN_VERTICAL_SLAB));
         addDrop(ModBlocks.CHISELED_COBSIDIAN_RUNIC);
         addDrop(ModBlocks.CHISELED_COBSIDIAN_RUNIC_SLAB, slabDrops(ModBlocks.CHISELED_COBSIDIAN_RUNIC_SLAB));
@@ -360,10 +328,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.CHISELED_ANDESITE_MOSSY_STAIRS);
         addDrop(ModBlocks.CHISELED_ANDESITE_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.CHISELED_ANDESITE_MOSSY_VERTICAL_SLAB));
         addDrop(ModBlocks.TILES_ANDESITE);
+        addDrop(ModBlocks.TILES_ANDESITE_WALL);
         addDrop(ModBlocks.TILES_ANDESITE_SLAB, slabDrops(ModBlocks.TILES_ANDESITE_SLAB));
         addDrop(ModBlocks.TILES_ANDESITE_STAIRS);
         addDrop(ModBlocks.TILES_ANDESITE_VERTICAL_SLAB, slabDrops(ModBlocks.TILES_ANDESITE_VERTICAL_SLAB));
-        addDrop(ModBlocks.TILES_ANDESITE_WALL);
         addDrop(ModBlocks.TILES_MOSSY_ANDESITE);
         addDrop(ModBlocks.TILES_MOSSY_ANDESITE_SLAB, slabDrops(ModBlocks.TILES_MOSSY_ANDESITE_SLAB));
         addDrop(ModBlocks.TILES_MOSSY_ANDESITE_STAIRS);
@@ -373,7 +341,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.TILES_CRACKED_ANDESITE_SLAB, slabDrops(ModBlocks.TILES_CRACKED_ANDESITE_SLAB));
         addDrop(ModBlocks.TILES_CRACKED_ANDESITE_STAIRS);
         addDrop(ModBlocks.TILES_CRACKED_ANDESITE_VERTICAL_SLAB, slabDrops(ModBlocks.TILES_CRACKED_ANDESITE_VERTICAL_SLAB));
-        addDrop(ModBlocks.TILES_CRACKED_ANDESITE_WALL);
         addDrop(ModBlocks.ANDESITE_BRICKS_CRACKED);
         addDrop(ModBlocks.ANDESITE_BRICKS_MOSSY);
         addDrop(ModBlocks.ANDESITE_BRICKS);
@@ -404,7 +371,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.TILES_CRACKED_GRANITE_SLAB, slabDrops(ModBlocks.TILES_CRACKED_GRANITE_SLAB));
         addDrop(ModBlocks.TILES_CRACKED_GRANITE_STAIRS);
         addDrop(ModBlocks.TILES_CRACKED_GRANITE_VERTICAL_SLAB, slabDrops(ModBlocks.TILES_CRACKED_GRANITE_VERTICAL_SLAB));
-        addDrop(ModBlocks.TILES_CRACKED_GRANITE_WALL);
         addDrop(ModBlocks.GRANITE_BRICKS_CRACKED);
         addDrop(ModBlocks.GRANITE_BRICKS_MOSSY);
 
@@ -434,20 +400,18 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.TILES_CRACKED_DIORITE_SLAB, slabDrops(ModBlocks.TILES_CRACKED_DIORITE_SLAB));
         addDrop(ModBlocks.TILES_CRACKED_DIORITE_STAIRS);
         addDrop(ModBlocks.TILES_CRACKED_DIORITE_VERTICAL_SLAB, slabDrops(ModBlocks.TILES_CRACKED_DIORITE_VERTICAL_SLAB));
-        addDrop(ModBlocks.TILES_CRACKED_DIORITE_WALL);
         addDrop(ModBlocks.DIORITE_BRICKS_CRACKED);
+        addDrop(ModBlocks.DIORITE_BRICKS_WALL);
         addDrop(ModBlocks.DIORITE_BRICKS_MOSSY);
         addDrop(ModBlocks.DIORITE_BRICKS);
 
         addDrop(ModBlocks.TUFF_BRICKS);
         addDrop(ModBlocks.TUFF_BRICKS_STAIRS);
-        addDrop(ModBlocks.TUFF_BRICKS_FENCE);
         addDrop(ModBlocks.TUFF_BRICKS_WALL);
         addDrop(ModBlocks.TUFF_BRICKS_SLAB, slabDrops(ModBlocks.TUFF_BRICKS_SLAB));
         addDrop(ModBlocks.TUFF_BRICKS_VERTICAL_SLAB, slabDrops(ModBlocks.TUFF_BRICKS_VERTICAL_SLAB));
         addDrop(ModBlocks.TUFF_TILES);
         addDrop(ModBlocks.TUFF_TILES_STAIRS);
-        addDrop(ModBlocks.TUFF_TILES_FENCE);
         addDrop(ModBlocks.TUFF_TILES_WALL);
         addDrop(ModBlocks.TUFF_TILES_SLAB, slabDrops(ModBlocks.TUFF_TILES_SLAB));
         addDrop(ModBlocks.TUFF_TILES_VERTICAL_SLAB, slabDrops(ModBlocks.TUFF_TILES_VERTICAL_SLAB));
@@ -458,14 +422,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.TUFF_BRICKS_CRACKED);
         addDrop(ModBlocks.TUFF_BRICKS_CRACKED_STAIRS);
-        addDrop(ModBlocks.TUFF_BRICKS_CRACKED_FENCE);
-        addDrop(ModBlocks.TUFF_BRICKS_CRACKED_WALL);
         addDrop(ModBlocks.TUFF_BRICKS_CRACKED_SLAB, slabDrops(ModBlocks.TUFF_BRICKS_CRACKED_SLAB));
         addDrop(ModBlocks.TUFF_BRICKS_CRACKED_VERTICAL_SLAB, slabDrops(ModBlocks.TUFF_BRICKS_CRACKED_VERTICAL_SLAB));
         addDrop(ModBlocks.TUFF_TILES_CRACKED);
         addDrop(ModBlocks.TUFF_TILES_CRACKED_STAIRS);
-        addDrop(ModBlocks.TUFF_TILES_CRACKED_FENCE);
-        addDrop(ModBlocks.TUFF_TILES_CRACKED_WALL);
         addDrop(ModBlocks.TUFF_TILES_CRACKED_SLAB, slabDrops(ModBlocks.TUFF_TILES_CRACKED_SLAB));
         addDrop(ModBlocks.TUFF_TILES_CRACKED_VERTICAL_SLAB, slabDrops(ModBlocks.TUFF_TILES_CRACKED_VERTICAL_SLAB));
         addDrop(ModBlocks.CHISELED_TUFF_CRACKED);
@@ -475,13 +435,11 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.TUFF_BRICKS_MOSSY);
         addDrop(ModBlocks.TUFF_BRICKS_MOSSY_STAIRS);
-        addDrop(ModBlocks.TUFF_BRICKS_MOSSY_FENCE);
         addDrop(ModBlocks.TUFF_BRICKS_MOSSY_WALL);
         addDrop(ModBlocks.TUFF_BRICKS_MOSSY_SLAB, slabDrops(ModBlocks.TUFF_BRICKS_MOSSY_SLAB));
         addDrop(ModBlocks.TUFF_BRICKS_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.TUFF_BRICKS_MOSSY_VERTICAL_SLAB));
         addDrop(ModBlocks.TUFF_TILES_MOSSY);
         addDrop(ModBlocks.TUFF_TILES_MOSSY_STAIRS);
-        addDrop(ModBlocks.TUFF_TILES_MOSSY_FENCE);
         addDrop(ModBlocks.TUFF_TILES_MOSSY_WALL);
         addDrop(ModBlocks.TUFF_TILES_MOSSY_SLAB, slabDrops(ModBlocks.TUFF_TILES_MOSSY_SLAB));
         addDrop(ModBlocks.TUFF_TILES_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.TUFF_TILES_MOSSY_VERTICAL_SLAB));
@@ -492,13 +450,11 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.CALCITE_BRICKS);
         addDrop(ModBlocks.CALCITE_BRICKS_STAIRS);
-        addDrop(ModBlocks.CALCITE_BRICKS_FENCE);
         addDrop(ModBlocks.CALCITE_BRICKS_WALL);
         addDrop(ModBlocks.CALCITE_BRICKS_SLAB, slabDrops(ModBlocks.CALCITE_BRICKS_SLAB));
         addDrop(ModBlocks.CALCITE_BRICKS_VERTICAL_SLAB, slabDrops(ModBlocks.CALCITE_BRICKS_VERTICAL_SLAB));
         addDrop(ModBlocks.CALCITE_TILES);
         addDrop(ModBlocks.CALCITE_TILES_STAIRS);
-        addDrop(ModBlocks.CALCITE_TILES_FENCE);
         addDrop(ModBlocks.CALCITE_TILES_WALL);
         addDrop(ModBlocks.CALCITE_TILES_SLAB, slabDrops(ModBlocks.CALCITE_TILES_SLAB));
         addDrop(ModBlocks.CALCITE_TILES_VERTICAL_SLAB, slabDrops(ModBlocks.CALCITE_TILES_VERTICAL_SLAB));
@@ -509,14 +465,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.CALCITE_BRICKS_CRACKED);
         addDrop(ModBlocks.CALCITE_BRICKS_CRACKED_STAIRS);
-        addDrop(ModBlocks.CALCITE_BRICKS_CRACKED_FENCE);
-        addDrop(ModBlocks.CALCITE_BRICKS_CRACKED_WALL);
         addDrop(ModBlocks.CALCITE_BRICKS_CRACKED_SLAB, slabDrops(ModBlocks.CALCITE_BRICKS_CRACKED_SLAB));
         addDrop(ModBlocks.CALCITE_BRICKS_CRACKED_VERTICAL_SLAB, slabDrops(ModBlocks.CALCITE_BRICKS_CRACKED_VERTICAL_SLAB));
         addDrop(ModBlocks.CALCITE_TILES_CRACKED);
         addDrop(ModBlocks.CALCITE_TILES_CRACKED_STAIRS);
-        addDrop(ModBlocks.CALCITE_TILES_CRACKED_FENCE);
-        addDrop(ModBlocks.CALCITE_TILES_CRACKED_WALL);
         addDrop(ModBlocks.CALCITE_TILES_CRACKED_SLAB, slabDrops(ModBlocks.CALCITE_TILES_CRACKED_SLAB));
         addDrop(ModBlocks.CALCITE_TILES_CRACKED_VERTICAL_SLAB, slabDrops(ModBlocks.CALCITE_TILES_CRACKED_VERTICAL_SLAB));
         addDrop(ModBlocks.CHISELED_CALCITE_CRACKED);
@@ -526,13 +478,11 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.CALCITE_BRICKS_MOSSY);
         addDrop(ModBlocks.CALCITE_BRICKS_MOSSY_STAIRS);
-        addDrop(ModBlocks.CALCITE_BRICKS_MOSSY_FENCE);
         addDrop(ModBlocks.CALCITE_BRICKS_MOSSY_WALL);
         addDrop(ModBlocks.CALCITE_BRICKS_MOSSY_SLAB, slabDrops(ModBlocks.CALCITE_BRICKS_MOSSY_SLAB));
         addDrop(ModBlocks.CALCITE_BRICKS_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.CALCITE_BRICKS_MOSSY_VERTICAL_SLAB));
         addDrop(ModBlocks.CALCITE_TILES_MOSSY);
         addDrop(ModBlocks.CALCITE_TILES_MOSSY_STAIRS);
-        addDrop(ModBlocks.CALCITE_TILES_MOSSY_FENCE);
         addDrop(ModBlocks.CALCITE_TILES_MOSSY_WALL);
         addDrop(ModBlocks.CALCITE_TILES_MOSSY_SLAB, slabDrops(ModBlocks.CALCITE_TILES_MOSSY_SLAB));
         addDrop(ModBlocks.CALCITE_TILES_MOSSY_VERTICAL_SLAB, slabDrops(ModBlocks.CALCITE_TILES_MOSSY_VERTICAL_SLAB));
@@ -553,8 +503,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDropWithSilkTouch(ModBlocks.SEA_LANTERN_STAIRS);
         addDropWithSilkTouch(ModBlocks.SEA_LANTERN_SLAB, ModBlocks.SEA_LANTERN_SLAB);
         addDropWithSilkTouch(ModBlocks.SEA_LANTERN_VERTICAL_SLAB, ModBlocks.SEA_LANTERN_VERTICAL_SLAB);
-        addDropWithSilkTouch(ModBlocks.SEA_LANTERN_FENCE);
-        addDropWithSilkTouch(ModBlocks.SEA_LANTERN_WALL);
 
         addDropWithSilkTouch(ModBlocks.P_ICE_WALL);
         addDropWithSilkTouch(ModBlocks.P_ICE_STAIR);
@@ -612,8 +560,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.NETHER_BRICK_VERTICAL_SLAB);
         addDrop(ModBlocks.CRACKED_NETHER_BRICK_VERTICAL_SLAB);
         addDrop(ModBlocks.CRACKED_NETHER_BRICK_SLAB);
-        addDrop(ModBlocks.CRACKED_NETHER_BRICK_WALL);
-        addDrop(ModBlocks.CRACKED_NETHER_BRICK_FENCE);
         addDrop(ModBlocks.CRACKED_NETHER_BRICK_STAIRS);
 
         addDrop(ModBlocks.CHISELED_NETHER_BRICK_VERTICAL_SLAB);
@@ -627,12 +573,10 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.SMOOTH_BASALT_SLAB);
         addDrop(ModBlocks.SMOOTH_BASALT_STAIRS);
         addDrop(ModBlocks.SMOOTH_BASALT_WALL);
-        addDrop(ModBlocks.SMOOTH_BASALT_FENCE);
 
         addDrop(ModBlocks.BLACKSTONE_VERTICAL_SLAB);
         addDrop(ModBlocks.BLACKSTONE_FENCE);
 
-        addDrop(ModBlocks.GILDED_BLACKSTONE_FENCE);
         addDrop(ModBlocks.GILDED_BLACKSTONE_WALL);
         addDrop(ModBlocks.GILDED_BLACKSTONE_SLAB);
         addDrop(ModBlocks.GILDED_BLACKSTONE_VERTICAL_SLAB);
@@ -650,6 +594,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.AMETHYST_STAIRS);
         addDrop(ModBlocks.AMETHYST_WALL);
+        addDrop(ModBlocks.AMETHYST_FENCE);
         addDrop(ModBlocks.AMETHYST_VERTICAL_SLAB,slabDrops(ModBlocks.AMETHYST_VERTICAL_SLAB));
         addDrop(ModBlocks.AMETHYST_SLAB,slabDrops(ModBlocks.AMETHYST_SLAB));
 
@@ -823,7 +768,6 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB,slabDrops(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_VERTICAL_SLAB));
         addDrop(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_SLAB,slabDrops(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_SLAB));
-        addDrop(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_WALL);
         addDrop(ModBlocks.CRACKED_POLISHED_BLACKSTONE_BRICKS_STAIRS);
 
         addDrop(ModBlocks.END_STONE_SLAB,slabDrops(ModBlocks.END_STONE_SLAB));
@@ -837,6 +781,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.QUARTZ_BRICKS_VERTICAL_SLAB,slabDrops(ModBlocks.QUARTZ_BRICKS_VERTICAL_SLAB));
 
         addDrop(ModBlocks.OBSIDIAN_BRICKS);
+        addDrop(ModBlocks.OBSIDIAN_BRICKS_WALL);
         addDrop(ModBlocks.OBSIDIAN_BRICKS_CRACKED);
         addDrop(ModBlocks.OBSIDIAN_BRICKS_MOSSY);
         addDrop(ModBlocks.COBSIDIAN_BRICKS);
